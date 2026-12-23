@@ -1,0 +1,55 @@
+{
+ "n_comps": 347,
+ "n_people_results": 233508,
+ "median_persistence": 0.262,
+ "A1": {
+  "slope": -0.177,
+  "se": 0.022,
+  "p_one_sided": 1.4844438373805414e-15,
+  "rho": -0.445,
+  "passed": true
+ },
+ "A2": {
+  "thirds": [
+   {
+    "fragility": 0.025,
+    "comps": 118,
+    "medal_next": 0.424,
+    "near_miss_next": 0.222,
+    "advantage": 0.202,
+    "ci": [
+     0.187,
+     0.217
+    ]
+   },
+   {
+    "fragility": 0.134,
+    "comps": 118,
+    "medal_next": 0.39,
+    "near_miss_next": 0.208,
+    "advantage": 0.182,
+    "ci": [
+     0.162,
+     0.201
+    ]
+   },
+   {
+    "fragility": 0.543,
+    "comps": 118,
+    "medal_next": 0.321,
+    "near_miss_next": 0.196,
+    "advantage": 0.125,
+    "ci": [
+     0.111,
+     0.138
+    ]
+   }
+  ],
+  "difference": 0.077,
+  "ci": [
+   0.057,
+   0.098
+  ],
+  "passed": true
+ }
+}

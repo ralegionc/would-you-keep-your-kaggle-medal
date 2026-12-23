@@ -78,6 +78,25 @@ def flips():
     fig.savefig(ROOT / "figures" / "flip_validation.png", dpi=160, facecolor=BG); plt.close(fig)
 
 
+def persistence():
+    z = json.load(open(R / "round4_persistence.json"))["A2"]["thirds"]
+    names = ["Most stable third", "Middle third", "Most fragile third"]
+    fig, ax = plt.subplots(figsize=(9, 5.5), facecolor=BG); style(ax)
+    for i, t in enumerate(z):
+        for dx, v, col in [(-0.19, t["medal_next"], HUE), (0.19, t["near_miss_next"], "#5d6470")]:
+            ax.bar(i + dx, v * 100, width=0.34, color=col)
+            ax.text(i + dx, v * 100 + 1, f"{v:.0%}", color=INK, ha="center", fontsize=11)
+        ax.text(i, -7.5, f"advantage {t['advantage'] * 100:.1f} points", color=INK, ha="center", fontsize=10)
+    ax.set_xticks(range(3), names); ax.tick_params(axis="x", pad=22, labelsize=11)
+    ax.set_yticks([0, 20, 40], ["0%", "20%", "40%"]); ax.set_ylim(0, 50); ax.set_xlim(-0.5, 2.5)
+    for x, col, lab in [(1.42, HUE, "Medal winners"), (1.97, "#5d6470", "Near misses")]:
+        ax.scatter([x], [47.5], s=60, marker="s", color=col); ax.text(x + 0.05, 47.5, lab, color=INK, va="center", fontsize=10)
+    fig.text(0.07, 0.93, "A medal from a stable competition says more about you", color=INK, fontsize=15, weight="bold")
+    fig.text(0.07, 0.885, "Share who win a medal in their next medal competition", color=MUTE, fontsize=10)
+    plt.subplots_adjust(left=0.07, right=0.97, top=0.84, bottom=0.16)
+    fig.savefig(ROOT / "figures" / "skill.png", dpi=160, facecolor=BG); plt.close(fig)
+
+
 def main():
     (ROOT / "figures").mkdir(exist_ok=True); (ROOT / "docs").mkdir(exist_ok=True)
     summ = json.load(open(R / "round3_summary.json"))
@@ -87,7 +106,7 @@ def main():
     dl = pd.read_parquet(ROOT / "data" / "competitions.parquet").set_index("Id").DeadlineDate
     base["deadline"] = pd.to_datetime(base.Id.map(dl))
     base = base.sort_values("deadline").reset_index(drop=True)
-    wall(base); heldout(d, summ); flips()
+    wall(base); heldout(d, summ); flips(); persistence()
     rec = base[["slug", "title", "year", "metric", "segment", "n_medals", "usd", "winner_tied",
                 "winner_gap_over_se", "fresh", "observed"]].round(3)
     rec = rec.astype(object).where(rec.notna(), None)

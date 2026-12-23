@@ -63,3 +63,15 @@ Only 7 clean competitions state a test-set size (regex hits read by hand; inform
 - Winner stays first: model 0.38, but 0.48 of private winners were first on the public board. The model looks too pessimistic about winners and K4 did not test this, so it is not reported as a finding.
 - Largest miss: ai-agent-security-multi-step-tool-attacks, predicted 0.01, observed 0.99. Kept in.
 - The title "Half the Medals Could Flip" is not supported (average is about a quarter), so the README and page are retitled "Would You Keep Your Kaggle Medal?". The Wall of Medals now shows predicted turnover instead of the "inside the disagreement" share.
+
+## 2026-12-23: Round 4
+
+Plan committed first (f8baaf9).
+
+- A1 PASS: persistence on fragility, slope -0.177 (SE 0.022), 347 competitions, rho -0.45. A2 PASS: medal advantage 0.202, 0.182, 0.125 from stable to fragile thirds; difference 0.077 (0.057 to 0.098). Exploratory check with next-competition fixed effects and prior record, 116,313 results: medal x fragility -0.108 (SE 0.015).
+- B1 FAIL: held-out R squared 0.033. B2 PASS: file size coefficient -0.062 per SD (-0.108 to -0.014), 255 competitions with a listed file. The other coefficients are associations from a model that does not predict, so they are not reported as findings.
+- C1 PASS by rule: top-20 noise band chosen; held-out predicted 0.387, observed 0.413, Brier 0.193 against 0.258. But on even Ids predicted 0.392, observed 0.538; pooled 0.390 against 0.477. Fresh-sample estimate 0.43, probably low.
+- D1 FAIL for Home Depot: 99 usable files, 50 kept, median true SE 0.000457, inferred 0.000263, ratio 0.576 (limit 0.667). Jigsaw toxic not tested: its answers need the competition rules to be accepted. The Home Depot answers came from a public Kaggle dataset copy (omeraflalo/home-depot-solution).
+- D, exploratory (src/real_files_check.py): over 200 random splits the formula gives 1.00 of the true SE with the SD and 0.84 with the MAD. Kaggle lists the public share as 20%, which is public over all rows; over scored rows it is 30%. Correcting it gives a ratio of 0.71. The registered verdict stays FAIL.
+- While writing D, the script first read the gold-tier noise; it was changed to the medal-zone noise named in the plan before any prediction file had been scored.
+- The first attempts to list files and fetch notebooks were rate limited by Kaggle, and were rerun one request at a time.

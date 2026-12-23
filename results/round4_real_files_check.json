@@ -1,0 +1,25 @@
+{
+ "rows": {
+  "Private": 78419,
+  "Ignored": 54626,
+  "Public": 33648
+ },
+ "public_share_of_all_rows": 0.202,
+ "public_share_of_scored_rows": 0.3,
+ "true_se": 0.00045698958918561695,
+ "formula_on_real_split_over_true": [
+  0.417,
+  0.681
+ ],
+ "formula_on_random_splits_over_true": {
+  "mad_median": 0.839,
+  "sd_median": 1.0,
+  "mad_range": [
+   0.439,
+   1.573
+  ]
+ },
+ "board_over_true": 0.576,
+ "board_over_true_with_scored_share": 0.706,
+ "best_file_rmse": 0.464
+}

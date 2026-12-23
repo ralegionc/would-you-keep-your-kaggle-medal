@@ -1,0 +1,67 @@
+{
+ "chosen": "20",
+ "choose": {
+  "10": {
+   "n": 179,
+   "observed": 0.538,
+   "predicted": 0.409,
+   "brier": 0.2205
+  },
+  "20": {
+   "n": 179,
+   "observed": 0.538,
+   "predicted": 0.392,
+   "brier": 0.2099
+  },
+  "50": {
+   "n": 179,
+   "observed": 0.538,
+   "predicted": 0.373,
+   "brier": 0.2101
+  },
+  "zone": {
+   "n": 179,
+   "observed": 0.538,
+   "predicted": 0.358,
+   "brier": 0.2415
+  }
+ },
+ "held_out": {
+  "10": {
+   "n": 172,
+   "observed": 0.413,
+   "predicted": 0.401,
+   "brier": 0.1916,
+   "brier_constant": 0.2581
+  },
+  "20": {
+   "n": 172,
+   "observed": 0.413,
+   "predicted": 0.387,
+   "brier": 0.1931,
+   "brier_constant": 0.2581
+  },
+  "50": {
+   "n": 172,
+   "observed": 0.413,
+   "predicted": 0.354,
+   "brier": 0.1866,
+   "brier_constant": 0.2581
+  },
+  "zone": {
+   "n": 172,
+   "observed": 0.413,
+   "predicted": 0.346,
+   "brier": 0.2034,
+   "brier_constant": 0.2581
+  }
+ },
+ "C1_pass": true,
+ "n": 351,
+ "fresh_by_band": {
+  "10": 0.437,
+  "20": 0.43,
+  "50": 0.41,
+  "zone": 0.385
+ }
+}

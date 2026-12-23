@@ -14,7 +14,10 @@ Explore every competition: [interactive page](https://ralegionc.github.io/would-
 
 - **24% of medal places are predicted to change hands on fresh data** (95% interval 21% to 26%). The median competition is lower, at 12%, because a minority of very fragile competitions pull the average up.
 - **The prediction was tested on competitions it had not seen.** On 175 held-out competitions it predicted that 26.7% of places would differ on the public board. The real figure was 25.2%.
+- **A medal from a stable competition says more about you.** After a medal in the most stable third of competitions, people were 20 points likelier than near misses to win a medal next time. After one in the most fragile third, the edge was 12.5 points.
 - **Winners are fragile too.** In 73% of 359 competitions, the winner's lead over second place is within the noise. Only 48% of private winners were also first on the public board.
+
+![Skill](figures/skill.png)
 
 ![Held-out test](figures/heldout_turnover.png)
 
@@ -34,9 +37,24 @@ The medal zone is the top M teams by private score, where M is the number of med
 
 ![Flip validation](figures/flip_validation.png)
 
+## Round 4: four further tests
+
+The plan was committed before any of these results were computed.
+
+| Question | Verdict | Result |
+|---|---|---|
+| A. Do fragile medals predict less? | **Passed both tests** | Finishing order predicts the next result less well in fragile competitions (347 competitions). The medal advantage falls from 20 to 12.5 points; difference 7.7, 95% interval 5.7 to 9.8 |
+| B. Can fragility be seen before launch? | **Failed** as a prediction | Bigger sample submission files, a stand-in for test-set size, go with less fragility. But the full model explains only 3% of the variation on unseen competitions |
+| C. Would the winner win again? | Passed, with doubts | About 43% would stay first. The held-out half fits (39% predicted, 41% seen on the public board), but the half used for tuning does not (39% against 54%), so 43% is probably too low |
+| D. Does the noise match real prediction files? | **Failed** narrowly in one competition, other not tested | Home Depot: the inferred noise was 0.58 of the true value, outside the 0.67 limit |
+
+**On A.** The gap remains when comparing only people who met in the same next competition, with their earlier record held fixed (exploratory). This is a pattern in who does well later, not proof of what caused it.
+
+**On D.** With 50 real prediction files and the true answers, the noise formula itself was right on average over 200 random splits (ratio 1.00). The shortfall came from two things: the junk-resistant spread ran about 16% low here, and Kaggle's listed public share (20%) counts rows that were never scored (it is 30% of scored rows). Correcting the share gives 0.71. Both errors make the noise too small, so in competitions like this one fragility may be understated. The Jigsaw toxic comment answers sit behind rules that were not accepted, so that half was not run.
+
 ## Pre-registration record
 
-[PREREG.md](PREREG.md) was written before any results and amended only through dated deviations. Rounds 1 and 2 were first committed after they were finished, so git does not prove their order. The Round 3 plan has its own commit, made before Round 3 was run. [LOG.md](LOG.md) has the full history.
+[PREREG.md](PREREG.md) was written before any results and amended only through dated deviations. Rounds 1 and 2 were first committed after they were finished, so git does not prove their order. The Round 3 and Round 4 plans each have their own commit, made before that round was run. [LOG.md](LOG.md) has the full history.
 
 | Step | Outcome |
 |---|---|
@@ -55,12 +73,13 @@ The medal zone is the top M teams by private score, where M is the number of med
 
 ## Reproduce
 
-Needs the Kaggle CLI, Python 3.12, `pip install -r requirements.txt`, and about 4 GB of disk. Meta Kaggle is updated daily, so a fresh download will shift the numbers slightly.
+Needs the Kaggle CLI, Python 3.12, `pip install -r requirements.txt`, and about 5 GB of disk (18 GB with the real prediction files). Round 4D also needs the Home Depot answers, saved as `data/real/answers/solution.csv`. Meta Kaggle is updated daily, so a fresh download will shift the numbers slightly.
 
 ```
 kaggle datasets download kaggle/meta-kaggle -f Competitions.csv -p data/raw --unzip
 kaggle datasets download kaggle/meta-kaggle -f Teams.csv -p data/raw --unzip
 kaggle datasets download kaggle/meta-kaggle -f Submissions.csv -p data/raw --unzip
+kaggle datasets download kaggle/meta-kaggle -f TeamMemberships.csv -p data/raw --unzip
 python src/build_tables.py
 python src/earliest.py
 python src/latest_unselected.py
@@ -72,6 +91,12 @@ python src/analytic_check.py
 python src/round2.py
 python src/rescore.py                # Round 3, about 4 minutes on 5 cores
 python src/validate_flips.py
+python src/persistence.py            # Round 4A, also needs TeamMemberships.csv
+python src/persistence_check.py
+python src/file_sizes.py && python src/design.py                     # Round 4B
+python src/winners.py                                                # Round 4C
+python src/fetch_predictions.py home-depot-product-search-relevance  # Round 4D, about 13 GB
+python src/real_files.py && python src/real_files_check.py
 python src/figures.py
 python -m pytest tests
 ```
@@ -80,7 +105,7 @@ python -m pytest tests
 
 - The prediction is for averages. For a single competition it is typically off by about 9 points, and sometimes far more. The worst held-out miss was a 2026 competition predicted at 1% where 99% of places differed.
 - Fresh private data cannot be observed. The held-out test is on the public board, which is the closest real substitute, and final submissions were partly chosen by public score.
-- The model also estimates how often winners would stay first (38%), but that disagrees with the 48% seen on the public board, so it is not used as a finding.
+- Kaggle's public share can include unscored rows. How many competitions this affects is unknown.
 - Meta Kaggle does not record test-set sizes, so the formula check covers only 7 competitions.
 - Time-based splits are found by a keyword search of competition descriptions, which can miss some.
 - The flip check compares final submissions, which teams chose partly by public score. It shows that the noise scale is informative, not that any one medal was decided by chance.

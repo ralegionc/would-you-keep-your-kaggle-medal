@@ -1,0 +1,16 @@
+{
+ "files": 99,
+ "used": 50,
+ "testable": true,
+ "rows_public": 33648,
+ "rows_private": 78419,
+ "best_private_rmse": 0.46403,
+ "median_true_se": 0.00045698958918561695,
+ "true_se_quartiles": [
+  0.0003582896277557191,
+  0.000572716182616421
+ ],
+ "board_se": 0.0002634444521391111,
+ "ratio_board_over_true": 0.576,
+ "passed": false
+}

@@ -93,3 +93,33 @@ Any change to this plan after results are seen is logged here with a date and re
 **If R1 fails,** the observed public-board turnover is reported as a plain fact, and the fresh-sample figure is labelled unvalidated.
 
 **Known limits.** Final submissions were partly chosen by public score, and the public part is usually smaller than the private part. Split shift counts as noise here.
+
+## Round 4 plan (2026-12-23, committed before any Round 4 outcome was computed)
+
+**Already seen:** everything in Rounds 1 to 3, including the overall 48% of private winners who were first on the public board. **Not seen:** any person's results across competitions, any relation between fragility and design, winner results split by Id, any real prediction file. Fragility means the Round 3 predicted turnover of a competition.
+
+### A. Does a fragile medal say less about skill?
+
+People are followed through TeamMemberships. The *next result* is the person's finish in the medal competition with the nearest later deadline, as the share of teams they beat on the private board.
+
+- **A1.** Within each competition, among people ranked 1 to 5M (M = medals awarded) who have a next result, take the Spearman correlation between finish and next result. Competitions need at least 50 such people. Prediction: this persistence falls as fragility rises. Pass: slope negative with one-sided p < 0.05 in a regression of persistence on fragility, log teams and year (robust errors).
+- **A2.** Medal advantage = share of medal winners who win a medal next time, minus the same share for near misses (ranks M+1 to 2M). Prediction: larger in the most stable third of competitions than in the most fragile third. Pass: the 95% interval of the difference, resampling competitions, is above zero.
+
+### B. What makes a competition fragile?
+
+Ridge regression of fragility on facts fixed before launch: public share, metric class, log prize, notebook-only rule, daily submission limit, maximum team size, competition type, year, and log size of the sample submission file as a stand-in for test-set size. Fitted on even Ids, tested on odd Ids.
+
+- **B1.** Held-out R squared above 0.10.
+- **B2.** Fragility falls with sample submission size, all else equal, over all competitions with a listed file: coefficient below zero with a 95% interval excluding zero.
+
+### C. Repair the winner estimate
+
+Suspected cause: top teams use similar models, so noise between them is smaller than noise in the wider medal zone. Candidates measure noise among private ranks 1 to 10, 20, 50 or the Round 3 band. Even Ids choose the candidate with the lowest Brier score for "private winner was also first on the public board". Exact public ties for first count as fractions. Odd Ids test it.
+
+- **C1.** On held-out competitions, mean prediction within 0.05 of the observed rate, and Brier score better than always predicting the even-Id rate. If it fails, no winner estimate is reported.
+
+### D. Real prediction files
+
+For home-depot-product-search-relevance and jigsaw-toxic-comment-classification-challenge, whose test answers were later released, prediction files are taken from public notebooks. Files scoring in the worse half are dropped. For every pair of the rest, the true noise on their private score gap is computed from the rows, and the median is compared with the noise the method infers from the leaderboard alone.
+
+- **D1.** The two agree within a factor of 1.5 in both competitions. At least 8 usable files are needed per competition; otherwise that competition is not testable. Public notebooks are not medal entries, so this checks the scale only.

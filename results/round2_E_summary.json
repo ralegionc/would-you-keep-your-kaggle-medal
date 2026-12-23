@@ -1,0 +1,14 @@
+{
+ "estimator": "E",
+ "n": 359,
+ "n_unmeasurable": 27,
+ "median_share": 0.845,
+ "mean_share": 0.666,
+ "median_gold_share": 0.0,
+ "share_comps_half_or_more": 0.669,
+ "winner_tied_share": 0.852,
+ "n_winner_tied": 306,
+ "usd_total": 19358135,
+ "usd_in_winner_tied": 16887085,
+ "featured_median": 0.896
+}

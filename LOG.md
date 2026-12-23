@@ -1,0 +1,55 @@
+# Log
+
+## 2026-12-17: K1 simulation, FAIL
+
+`src/sim_k1.py`, 40 repeats per cell, results in `results/k1_simulation.json`.
+
+- Factor model (n 10k to 1M, smooth losses): all 27 cells pass (median SE_hat / SE_true within 0.8 to 1.2).
+- Binary model (n 1k and 5k, accuracy-like): passes when teams submit once (K = 1). Fails in 9 of 12 cells where teams choose among 5 or 20 variants: the estimator UNDERESTIMATES noise, ratio 0.56 to 0.80.
+- Cause: picking the best of K variants on the public score squeezes each team's public noise, so pub - priv spreads less than true sampling noise. The effect is strongest when variants make independent row-level errors, small n, small p.
+- Direction: SE too small means fewer ties, so luck share would be UNDERSTATED. Conservative for H1, but K1 is void as pre-registered, so no hypotheses are tested yet.
+
+## 2026-12-17: K1 rerun after Deviation 1, PASS
+
+Estimator now uses each team's earliest (unselected) submission. Results in `results/k1_rerun_deviation1.json`, 40 repeats per cell.
+
+- All 51 cells pass. Median SE_hat / SE_true is 0.895 to 1.102 (lowest: factor n 10k, p 0.5, K 1).
+- Stress cells where the earliest submission is weaker: 0.99 to 1.10. A weaker early model slightly OVERSTATES noise (up to 10%), which would inflate luck share a little; to be reported with the H1 result.
+
+## 2026-12-17: first real run (src/analyze.py), results NOT trustworthy as registered
+
+K3: 461 medal competitions, 18 excluded as time-based splits, 59 for public share 0 or 100; 386 analysed (16% excluded, under the 40% limit). K2 median ratio 1.04, did not fire.
+
+Registered estimator (Deviation 1) gives: H1 median luck share 0.77 (pass), H2 fails (threshold 0.34 vs continuous 0.90, reverse direction), H3 fails (rho 0.07, p 0.19), H4 passes (rho 0.14, p 0.004). Robustness: z 1.64 gives 0.69, Featured only gives 0.80.
+
+Diagnostic that breaks it: in the medal band, a team's earliest submission is often junk (median 54% of band teams have an earliest private score more than 5 final-noise SDs from their final score). The SE from earliest submissions is a median 2.0x the SE from final submissions (IQR 1.2x to 7.6x, with absurd outliers from broken scores). The K1 stress test assumed the early model was only slightly weaker, which real data does not respect. So the 0.77 figure and the H2 reversal are likely inflated by junk early submissions (log-loss style metrics explode on junk, which fits H2 going the wrong way).
+
+Bracket: with the original final-submission estimator, which K1 showed UNDERSTATES noise (ratio 0.56 to 1.0), median luck share is 0.43. That is a conservative lower bound, not a registered test. True value is likely between 0.43 and 0.77.
+
+PREREG said no further rescue after Deviation 1, so H1-H4 are reported as above with this flag; any new estimator would be exploratory.
+
+## 2026-12-17: exploratory analytic check (src/analytic_check.py), DOES NOT confirm the bracket
+
+Only 7 clean competitions state a test-set size (regex hits read by hand; informs2010 dropped as a time split, allen-ai dropped for filler questions). Results in results/analytic_check.csv.
+
+- Formula SE vs data-driven SE: the final-submission SE (the one K1 says UNDERSTATES noise) still exceeds the formula upper bound in 4 of 7 (R 8x, decoding-the-human-brain 1.3x, accelerometer 1.2x, facial-expression 1.8x). Earliest-submission SE is above in 4 of 7.
+- Formula luck share: mostly low (upper bounds 6% to 30%), except stumbleupon (98 to 100%, all methods agree) and decoding-the-human-brain (1 to 88%, too wide to say).
+- Reading: public-vs-private disagreement is not pure sampling noise. Grouped rows (subjects, packages, sequences) shrink the effective n, which the row-count formulas miss; or the split itself is not random, so pub-priv differences include distribution shift. The data-driven method counts both as "luck". The 43% to 77% bracket therefore measures public-private disagreement, not row-sampling luck alone.
+- n = 7 is too small to settle which explanation dominates.
+
+## 2026-12-17: Round 2 (exploratory, rule set in advance in PREREG)
+
+- K1b (src/sim_k1b.py, junk early submissions, K 2/5/20): chosen by rule = L-MAD (worst |log ratio| 0.47). NOT validated: 0.89 to 1.05 for K >= 5, but up to 1.60 at K = 2 (the only unselected submission is the junk one). E and L with SD are 2.3x off in the factor model. Median team makes about 16 submissions.
+- Real data, all six estimators (src/round2.py): median share F 0.43, F-MAD 0.23, L 0.63, L-MAD 0.35, E 0.77, E-MAD 0.43. Median gold share 0 for all. SD vs MAD matters a lot: real pub-priv differences are heavy-tailed.
+- Winner inside disagreement with 2nd: 0.65 (F-MAD) to 0.79 (E); L-MAD 0.68, 263 competitions, $15.5M of $20.1M USD prizes.
+- Real-data validation (src/validate_flips.py): L-MAD tied calls show public/private order flips 40.3% vs 3.3% when separated; by lead in noise units: <0.5 gives 52%, 0.5-1 gives 39%, 1-2 gives 16%, 2-4 gives 2%, >4 gives 6%. Same pattern for all six estimators.
+- Added: tests/test_core.py (6 pass), figures/flip_validation.png, interactive docs/index.html (verified in browser: sort, filters, tooltip, no console errors).
+
+## 2026-12-23: pre-publication audit, corrections to Round 2
+
+- Competitions with zero measured noise (27 for L-MAD) had been counted as "winner separated" and as 0% medal share. They cannot be measured, so they are now dropped. This supersedes the Round 2 numbers above.
+- Corrected, L-MAD, 359 competitions: winner inside disagreement 73% (six estimators: 69% to 85%), $15.5M of $19.4M; median medal share 0.39 (0.27 to 0.85); flips 40.3% when tied vs 4.2% when separated; by lead 50%, 39%, 16%, 2%, 6%. Exact ties now fall in the lowest bin.
+- The registered H1 to H4 results are left as first reported, zero-noise competitions included.
+- Formula check miscounted: the final-submission SE exceeds the assumed formula ceiling in 5 of 7 (socialNetwork was missed), and so does the earliest-submission SE. The AUC ceiling assumes balanced classes and a correlation of 0.5 between models, so it is not a strict maximum.
+- "Median team makes about 16 submissions" was the median over competitions of the average per team. The median medal team made 28 scored submissions; 18% made fewer than 5.
+- sim_k1.py --original restores the estimator that failed K1; the first three cells reproduce exactly.

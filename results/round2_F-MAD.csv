@@ -1,0 +1,348 @@
+Id,slug,title,year,metric,segment,p,teams,n_medals,share,gold_share,se_gold,winner_gap_over_se,winner_tied,usd
+2435,hivprogression,Predict HIV Progression,2010,MCE,Featured,0.3,107,42,0.35714285714285715,0.0,1.6004958264035558,0.7222798337266765,True,500.0
+2439,informs2010,INFORMS Data Mining Contest 2010,2010,AUC,Featured,0.1,145,58,0.3448275862068966,0.0,0.003644750142250819,0.2587296928971656,True,0.0
+2445,unimelb,Predict Grant Applications,2011,AUC,Featured,0.25,203,81,0.3950617283950617,0.0,0.003881531104157857,1.927342167216035,True,5000.0
+2447,chess,Chess ratings - Elo versus the Rest of the World,2010,RMSE,Featured,0.2,252,100,0.25,0.0,0.004518706353275441,0.01350721898663716,True,617.0
+2448,tourism1,Tourism Forecasting Part One,2010,Custom,Featured,0.2,55,22,0.4090909090909091,0.0,0.01729080051855943,0.012727019103281886,True,500.0
+2452,tourism2,Tourism Forecasting Part Two,2010,Custom,Featured,0.2,42,16,0.125,0.0,0.0033943672597832697,3.4527619423373257,False,500.0
+2454,R,R Package Recommendation Engine,2011,AUC,Featured,0.62,57,22,0.36363636363636365,0.0,0.0016080278731325365,3.0272926388818266,False,150.0
+2464,socialNetwork,IJCNN Social Network Challenge,2011,AUC,Featured,0.2,117,46,0.06521739130434782,0.0,0.003964026066286175,2.9306075886257155,False,950.0
+2467,RTA,RTA Freeway Travel Time Prediction,2011,RMSE,Featured,0.3,354,100,0.78,0.0,3.5991332687770026,0.10057963534141615,True,10000.0
+2478,stayalert,Stay Alert! The Ford Challenge,2011,AUC,Featured,0.3,176,70,0.2714285714285714,0.0,0.0014516058905822745,8.000072079388879,False,950.0
+2479,ChessRatings2,Deloitte/FIDE Chess Rating Challenge,2011,CappedBinomialDeviance,Featured,0.3,181,72,0.1388888888888889,0.0,0.00017862655325185956,4.258416322338342,False,10000.0
+2487,mdm,Mapping Dark Matter,2011,RMSE,Featured,0.3,70,28,0.0,0.0,1.8741596722006906e-05,1.9712912748046572,False,3000.0
+2489,overfitting,Don't Overfit!,2011,AUC,Featured,0.1,259,100,0.04,0.0,0.0010341124229739495,0.623462604605957,True,500.0
+2496,hhp,Heritage Health Prize,2013,RMSLE,Featured,0.3,1350,135,0.34814814814814815,0.0,0.0005898557350301148,1.7808055742364146,True,500000.0
+2499,wikichallenge,Wikipedia's Participation Challenge,2011,RMSLE,Featured,0.3,90,36,0.1111111111111111,0.0,0.0035575739761576227,13.670088079699772,False,10000.0
+2509,ClaimPredictionChallenge,Allstate Claim Prediction Challenge,2011,NormalizedGini,Featured,0.5,102,40,0.5,0.0,0.012803120982259783,0.4765499352574575,True,10000.0
+2518,dunnhumbychallenge,dunnhumby's Shopper Challenge,2011,PercentCorrectVisits,Featured,0.3,276,100,0.19,0.0,0.2898385816967793,0.5421737031105702,True,10000.0
+2551,GiveMeSomeCredit,Give Me Some Credit,2011,AUC,Featured,0.3,924,100,0.5,0.0,0.00020453418409572028,1.2889341115075879,True,5000.0
+2564,DontGetKicked,Don't Get Kicked!,2012,Gini,Featured,0.3,570,100,0.24,0.0,0.001693958642709194,0.29558714064968344,True,10000.0
+2589,AlgorithmicTradingChallenge,Algorithmic Trading Challenge,2012,RMSE,Featured,0.3,111,44,0.18181818181818182,0.0,0.006862749780603698,0.42060837637146825,True,10000.0
+2602,GestureChallenge,CHALEARN Gesture Challenge,2012,GestureNormalizedLevenshteinMean,Featured,0.4,47,18,0.5,0.0,0.034486937171872296,1.9029952053285053,True,10000.0
+2606,WhatDoYouKnow,What Do You Know?,2012,CappedBinomialDeviance,Featured,0.4,238,94,0.5106382978723404,0.0,0.00027201214546939404,4.822126141128993,False,5000.0
+2609,PhotoQualityPrediction,Photo Quality Prediction,2011,CappedBinomialDeviance,Featured,0.3,200,80,0.1125,0.0,0.001317789026740613,0.027811977715027362,True,5000.0
+2667,asap-aes,The Hewlett Foundation: Automated Essay Scoring,2012,WeightedMeanQuadraticWeightedKappa,Featured,0.5,153,61,0.4426229508196721,0.0,0.07329451466422862,0.07169152075783232,True,100000.0
+2732,benchmark-bond-trade-price-challenge,Benchmark Bond Trade Price Challenge,2012,WMAE,Featured,0.3,263,100,0.34,0.0,0.00449572848356207,2.2931375993602687,False,17500.0
+2742,emvic,Eye Movements Verification and Identification Competition,2012,MulticlassLossOld,Research,0.25,46,18,0.2222222222222222,0.0,0.04393512487545264,3.24475347916805,False,0.0
+2748,kddcup2012-track1,"KDD Cup 2012, Track 1",2012,MAP@3,Featured,0.53,656,100,0.12,0.0,0.002074865933299763,3.7425075979723035,False,8000.0
+2749,kddcup2012-track2,"KDD Cup 2012, Track 2",2012,KddCtrAuc,Featured,0.42,163,65,0.23076923076923078,0.0,0.002103825054070191,0.3285413609179316,True,8000.0
+2762,awic2012,ICFHR 2012 - Arabic Writer Identification,2012,CategorizationAccuracy,Research,0.35,42,16,0.8125,0.25,0.02402672087480988,0.0,True,1000.0
+2780,bioresponse,Predicting a Biological Response,2012,LogLoss,Featured,0.25,698,100,0.83,0.0,0.004749855727502513,0.015888065827375168,True,20000.0
+2799,msdchallenge,Million Song Dataset Challenge,2012,MAP@k,Research,0.09,150,60,0.016666666666666666,0.0,0.000492634636134812,14.486667520885675,False,0.0
+2840,online-sales,Online Product Sales,2012,RMSLE,Featured,0.37,363,100,0.22,0.0,0.004456136178379832,0.3122449967707551,True,22500.0
+2860,twitter-psychopathy-prediction,Psychopathy Prediction Based on Twitter Usage,2012,MCAP,Research,0.3,111,44,0.9772727272727273,0.9,0.00406125009429073,0.6212844998047801,True,1000.0
+2895,twitter-personality-prediction,Personality Prediction Based on Twitter Stream,2012,MCAP,Research,0.3,89,35,1.0,1.0,0.002450812245928315,0.17263593193242474,True,500.0
+2947,FacebookRecruiting,Facebook Recruiting Competition,2012,MAP@k,Recruitment,0.25,418,99,0.0707070707070707,0.0,0.0001343300657189665,4.557338301219199,False,0.0
+2958,emc-data-science,EMC Israel Data Science Challenge,2012,MulticlassLossOld,Research,0.3,86,34,0.0,0.0,0.0023262999270478833,0.9442119195869205,True,10000.0
+2975,MerckActivity,Merck Molecular Activity Challenge,2012,WeightedR2,Featured,0.25,236,94,0.23404255319148937,0.0,0.002201067437147856,2.718021081716269,False,40000.0
+2984,pf2012-diabetes,Practice Fusion Diabetes Classification,2012,LogLoss,Research,0.25,145,58,0.46551724137931033,0.0,0.004671509433606357,0.6162691263034279,True,10000.0
+3046,job-recommendation,Job Recommendation Challenge,2012,MAP@k,Featured,0.3,81,32,0.03125,0.0,0.000979342551439604,5.223020505362838,False,20000.0
+3065,global-energy-forecasting-competition-2012-load-forecasting,Global Energy Forecasting Competition 2012 - Load Forecasting,2012,WRMSE,Research,0.25,103,41,0.8536585365853658,0.4,9257.666023835229,0.6953826106177114,True,7500.0
+3066,GEF2012-wind-forecasting,Global Energy Forecasting Competition 2012 - Wind Forecasting,2012,RMSE,Research,0.25,133,52,0.3269230769230769,0.0,0.0014685639378549844,1.041917270905756,True,7500.0
+3080,acm-sf-chapter-hackathon-small,Data Mining Hackathon on (20 mb) Best Buy mobile web site - ACM SF Bay Area Chapter,2012,MAP@k,Research,0.25,96,38,0.21052631578947367,0.0,0.0007460588136639756,9.881490626546999,False,600.0
+3084,DarkWorlds,Observing Dark Worlds,2012,DarkWorldsMetric,Recruitment,0.25,351,99,0.9494949494949495,0.5,0.07650243654941558,0.3218015187974376,True,20000.0
+3108,us-census-challenge,U.S. Census Return Rate Challenge,2012,NWMAE,Featured,0.25,243,97,0.020618556701030927,0.0,0.00801023859080581,1.9429182012049526,True,25000.0
+3163,facebook-ii,Facebook II - Mapping the Internet,2012,AUC,Recruitment,0.25,111,44,0.0,0.0,0.0015698248840538326,3.4724775701112844,False,0.0
+3175,galaxy-zoo-the-galaxy-challenge,Galaxy Zoo - The Galaxy Challenge,2014,RMSE,Research,0.25,326,100,0.01,0.0,0.00022871829610621343,11.415742750968239,False,16000.0
+3198,yelp-recruiting,Yelp Recruiting Competition,2013,RMSLE,Recruitment,0.3,350,100,0.05,0.0,0.001925291514455878,0.16662448328440166,True,0.0
+3338,amazon-employee-access-challenge,Amazon.com - Employee Access Challenge,2013,AUC,Featured,0.3,1686,168,0.31547619047619047,0.0,0.0009469001513756326,0.9232474991460924,True,5000.0
+3353,whale-detection-challenge,The Marinexplore and Cornell University Whale Detection Challenge,2013,AUC,Featured,0.3,245,98,0.02040816326530612,0.0,0.00036338458628943564,0.14858490490074244,True,10000.0
+3354,ams-2014-solar-energy-prediction-contest,AMS 2013-2014 Solar Energy Prediction Contest,2013,MAE,Research,0.41,160,64,0.390625,0.0,21668.150768489446,0.9473731791414579,True,1000.0
+3362,dogs-vs-cats,Dogs vs. Cats,2014,CategorizationAccuracy,Playground,0.3,213,85,0.011764705882352941,0.0,0.002078087944241059,2.9147673340431686,False,0.0
+3364,challenges-in-representation-learning-facial-expression-recognition-challenge,Challenges in Representation Learning: Facial Expression Recognition Challenge,2013,CategorizationAccuracy,Research,0.5,56,22,0.045454545454545456,0.0,0.010327389244915034,1.8346148657763421,True,500.0
+3366,challenges-in-representation-learning-the-black-box-learning-challenge,Challenges in Representation Learning: The Black Box Learning Challenge,2013,CategorizationAccuracy,Research,0.5,211,83,0.20481927710843373,0.0,0.008895599999999925,0.7194568101083824,True,500.0
+3377,icdar2013-gender-prediction-from-handwriting,ICDAR2013 - Gender Prediction from Handwriting,2013,LogLoss,Research,0.37,189,74,0.8648648648648649,0.0,0.025828559627309643,1.0115102992294054,True,1000.0
+3446,kdd-cup-2013-author-disambiguation,KDD Cup 2013 - Author Disambiguation Challenge (Track 2),2013,FScoreMicro,Featured,0.2,237,92,0.021739130434782608,0.0,0.00016953430268643749,2.622446998297955,False,7500.0
+3477,yelp-recsys-2013,RecSys2013: Yelp Business Rating Prediction,2013,RMSE,Research,0.1,158,63,0.14285714285714285,0.0,0.0012106819927573404,2.4878828936135577,False,500.0
+3504,expedia-personalized-sort,Personalize Expedia Hotel Searches - ICDM 2013,2013,NDCG@{K},Featured,0.25,336,100,0.0,0.0,0.000543581155775606,1.6721732103054419,True,25000.0
+3507,the-icml-2013-bird-challenge,The ICML 2013 Bird Challenge,2013,AUC,Research,0.33,76,30,0.8,0.14285714285714285,0.0487359074565398,0.08998073389337068,True,500.0
+3509,the-icml-2013-whale-challenge-right-whale-redux,The ICML 2013 Whale Challenge - Right Whale Redux,2013,AUC,Research,0.3,129,51,0.0196078431372549,0.0,0.0017710120678493598,0.4391127875558252,True,500.0
+3517,mlsp-2013-birds,MLSP 2013 Bird Classification Challenge,2013,AUC,Research,0.33,79,31,0.3870967741935484,0.0,0.0035856415673335413,1.5665818706628702,True,1800.0
+3524,accelerometer-biometric-competition,Accelerometer Biometric Competition,2013,AUC,Research,0.3,630,100,0.06,0.0,0.000319155793421952,0.16992406333672525,True,5000.0
+3526,stumbleupon,StumbleUpon Evergreen Classification Challenge,2013,AUC,Featured,0.2,624,100,0.67,1.0,0.003825193398513651,0.23096553168521267,True,5000.0
+3532,yandex-personalized-web-search-challenge,Personalized Web Search Challenge,2014,NDCG@{K},Featured,0.5,194,77,0.012987012987012988,0.0,0.00010270495823455054,1.030873657576144,True,9000.0
+3535,learning-social-circles,Learning Social Circles in Networks,2014,FacebookCircles,Playground,0.34,202,80,0.85,0.0,212.72949073881787,0.13162255925473662,True,0.0
+3539,facebook-recruiting-iii-keyword-extraction,Facebook Recruiting III - Keyword Extraction,2013,FScoreMicro,Recruitment,0.3,366,100,0.0,0.0,0.00012161286120423276,37.41979012904298,False,0.0
+3540,battlefin-s-big-data-combine-forecasting-challenge,The Big Data Combine Engineered by BattleFin,2013,MAE,Research,0.3,424,100,0.88,0.7,0.0010997943776004852,0.8354557527792175,True,18500.0
+3586,crowdflower-weather-twitter,Partly Sunny with a Chance of Hashtags,2013,RMSE,Playground,0.3,258,100,0.05,0.0,0.00013731420201775708,2.02169136827268,False,500.0
+3599,see-click-predict-fix,See Click Predict Fix,2013,RMSLE,Featured,0.3,530,100,0.04,0.0,0.0004250754398804144,3.532463546194591,False,4000.0
+3611,flight2-main,"Flight Quest 2: Flight Optimization, Main Phase",2014,GE-FQ2,Featured,0.5,121,47,0.7872340425531915,0.0,6.6520512218165955,0.8390216261892358,True,220000.0
+3634,lshtc,Large Scale Hierarchical Text Classification,2014,FScoreMacro,Research,0.5,119,47,0.2553191489361702,0.0,0.0005096796752995964,7.144301575333104,False,0.0
+3638,conway-s-reverse-game-of-life,Conway's Reverse Game of Life,2014,MAE,Playground,0.2,141,56,0.017857142857142856,0.0,4.008575894415076e-05,71.60429478207074,False,0.0
+3641,decoding-the-human-brain,DecMeg2014 - Decoding the Human Brain,2014,CategorizationAccuracy,Research,0.43,267,100,0.68,0.0,0.007462303161959799,3.797056456208229,False,5000.0
+3756,loan-default-prediction,Loan Default Prediction - Imperial College London,2014,MAE,Research,0.1,672,100,0.03,0.0,0.0020047375275387626,4.2402092427793345,False,10000.0
+3772,pakdd-cup-2014,PAKDD 2014 - ASUS Malfunctional Components Prediction,2014,MAE,Research,0.5,607,100,0.52,0.0,0.12192434210526333,0.7368743131197394,True,8500.0
+3774,connectomics,CONNECTOMICS,2014,AUC,Research,0.5,143,57,0.2982456140350877,0.0,0.0017778408586704973,0.3330518523238842,True,3000.0
+3788,allstate-purchase-prediction-challenge,Allstate Purchase Prediction Challenge,2014,CategorizationAccuracy,Featured,0.3,1566,156,0.4935897435897436,0.46153846153846156,0.0011288314312838566,0.24984848118893044,True,50000.0
+3800,seizure-detection,UPenn and Mayo Clinic's Seizure Detection Challenge,2014,MCAUC,Research,0.15,200,80,0.0625,0.0,0.0027522135097628815,2.2991397717123574,False,8000.0
+3816,walmart-recruiting-store-sales-forecasting,Walmart Recruiting - Store Sales Forecasting,2014,WMAE,Recruitment,0.3,688,100,0.19,0.0,18.527649685526583,3.774667501481096,False,0.0
+3887,higgs-boson,Higgs Boson Machine Learning Challenge,2014,HiggsBosonApproximateMedianSignificance,Featured,0.18,1784,177,0.8531073446327684,0.0,0.028678010722624634,0.5818589449483964,True,13000.0
+3897,acquire-valued-shoppers-challenge,Acquire Valued Shoppers Challenge,2014,AUC,Featured,0.2,949,100,0.3,0.0,0.0011454079703012681,2.21063216922786,False,30000.0
+3926,kdd-cup-2014-predicting-excitement-at-donors-choose,KDD Cup 2014 - Predicting Excitement at DonorsChoose.org,2014,AUC,Research,0.25,472,100,0.51,0.0,0.007439742262975615,0.6634623754583966,True,2000.0
+3928,wise-2014,Greek Media Monitoring Multilabel Classification (WISE 2014),2014,FScoreMicro,Research,0.7,120,48,0.125,0.0,0.002043824706075701,0.9938280820122977,True,680.0
+3929,avito-prohibited-content,The Hunt for Prohibited Content,2014,AP@{K},Featured,0.5,284,100,0.08,0.0,0.0008579510590137722,1.2199468154940383,True,25000.0
+3933,mlsp-2014-mri,MLSP 2014 Schizophrenia Classification Challenge,2014,AUC,Research,0.01,313,100,0.5,0.0,0.007289053874477221,0.7035488029745027,True,0.0
+3934,criteo-display-ad-challenge,Display Advertising Challenge,2014,LogLoss,Research,0.2,717,100,0.03,0.0,6.815541311062404e-05,9.326760028647255,False,16000.0
+3951,liberty-mutual-fire-peril,Liberty Mutual Group - Fire Peril Loss Cost,2014,NormalizedWeightedGini,Featured,0.5,632,100,0.92,0.2727272727272727,0.02043062205870505,0.289896035493855,True,25000.0
+3960,seizure-prediction,American Epilepsy Society Seizure Prediction Challenge,2014,AUC,Research,0.4,504,100,0.47,0.0,0.02004988272700953,1.0129230699532417,True,25000.0
+3966,afsis-soil-properties,Africa Soil Property Prediction Challenge,2014,MCRMSE,Research,0.13,1231,123,0.9186991869918699,0.16666666666666666,0.009110262117119657,0.026717327000555215,True,8000.0
+3978,datasciencebowl,National Data Science Bowl,2015,MulticlassLossOld,Featured,0.07,1049,104,0.009615384615384616,0.0,0.001177022230792123,12.173733320500192,False,175000.0
+3984,tradeshift-text-classification,Tradeshift Text Classification,2014,LogLoss,Featured,0.3,374,100,0.01,0.0,1.4271721499158972e-05,0.1835849011733603,True,5000.0
+4031,axa-driver-telematics-analysis,Driver Telematics Analysis,2015,AUC,Featured,0.3,1524,152,0.07894736842105263,0.0,0.00044102454739489914,13.274130037177908,False,30000.0
+4043,inria-bci-challenge,BCI Challenge @ NER 2015,2015,AUC,Research,0.2,260,100,0.71,0.0,0.03555636640323119,0.4375275964078334,True,1000.0
+4104,diabetic-retinopathy-detection,Diabetic Retinopathy Detection,2015,QuadraticWeightedKappa,Featured,0.2,660,100,0.06,0.0,0.003216196145574082,1.4883900948445334,True,100000.0
+4117,malware-classification,Microsoft Malware Classification Challenge (BIG 2015),2015,MulticlassLossOld,Research,0.3,377,100,0.32,0.0,0.0021549483045568293,0.1889946472862782,True,16000.0
+4120,avazu-ctr-prediction,Click-Through Rate Prediction,2015,LogLoss,Featured,0.2,1602,160,0.025,0.0,5.621564997733223e-05,21.82276678827606,False,15000.0
+4195,how-much-did-it-rain,How Much Did It Rain?,2015,CRPS,Research,0.7,319,99,0.08080808080808081,0.0,1.9026349512186605e-05,2.5401062821411635,False,500.0
+4272,restaurant-revenue-prediction,Restaurant Revenue Prediction,2015,RMSE,Featured,0.01,2257,225,0.5244444444444445,0.0,7784.418242267413,0.18676742490841775,True,30000.0
+4280,otto-group-product-classification-challenge,Otto Group Product Classification Challenge,2015,MulticlassLoss,Featured,0.7,3507,350,0.06857142857142857,0.0,0.0012408803449089358,3.328253883554347,False,10000.0
+4294,facebook-recruiting-iv-human-or-bot,Facebook Recruiting IV: Human or Robot?,2015,AUC,Recruitment,0.3,983,100,1.0,1.0,0.0069826736706344915,0.1246494429417355,True,0.0
+4332,walmart-recruiting-sales-in-stormy-weather,Walmart Recruiting II: Sales in Stormy Weather,2015,RMSLE,Recruitment,0.3,484,100,0.14,0.0,0.0003712514069675955,0.4609451870968401,True,0.0
+4366,predict-west-nile-virus,West Nile Virus Prediction,2015,AUC,Featured,0.02,1304,130,0.06153846153846154,0.0,0.0008820410054172572,2.642546103028913,False,40000.0
+4378,pkdd-15-predict-taxi-service-trajectory-i,ECML/PKDD 15: Taxi Trajectory Prediction (I),2015,AHD@{Type},Research,0.5,381,100,0.88,0.1,0.2236142773172078,0.23625672847272006,True,250.0
+4383,pkdd-15-taxi-trip-time-prediction-ii,ECML/PKDD 15: Taxi Trip Time Prediction (II),2015,RMSLE,Research,0.5,345,100,0.75,0.2,0.027134961107325026,0.09529182336594742,True,250.0
+4407,crowdflower-search-relevance,Crowdflower Search Results Relevance,2015,QuadraticWeightedKappa,Featured,0.19,1324,132,0.4393939393939394,0.0,0.005034858547002064,0.6326892867897782,True,20000.0
+4438,avito-context-ad-clicks,Avito Context Ad Clicks,2015,LogLoss,Featured,0.3,413,100,0.04,0.0,4.477363214185185e-05,3.2355626421040324,False,20000.0
+4453,icdm-2015-drawbridge-cross-device-connections,ICDM 2015: Drawbridge Cross-Device Connections,2015,FScoreBetaMicro,Featured,0.3,338,100,0.0,0.0,0.0013748618753857832,4.564801520557923,False,10000.0
+4467,machinery-tube-pricing,Machinery Tube Pricing,2015,RMSLE,Featured,0.3,1320,132,0.03787878787878788,0.0,0.0008295260574023522,0.6829268928528877,True,30000.0
+4471,liberty-mutual-group-property-inspection-prediction,Liberty Mutual Group: Property Inspection Prediction,2015,NormalizedGini,Featured,0.3,2232,223,0.8116591928251121,0.0,0.0007328068446416664,0.24591521636493888,True,25000.0
+4477,grasp-and-lift-eeg-detection,Grasp-and-Lift EEG Detection,2015,MCAUC,Research,0.5,378,100,0.1,0.0,0.00173535824301545,0.4610535552949143,True,10000.0
+4481,coupon-purchase-prediction,Coupon Purchase Prediction,2015,MAP@{K},Featured,0.3,1072,107,0.08411214953271028,0.0,0.0005083449847857985,0.2447074214987282,True,50000.0
+4487,springleaf-marketing-response,Springleaf Marketing Response,2015,AUC,Featured,0.3,2221,221,0.5113122171945701,0.0,0.0002762958146609265,1.196285646116325,True,100000.0
+4488,flavours-of-physics,Flavours of Physics: Finding τ  →  μμμ,2015,CernWeightedAuc,Featured,0.01,673,100,0.4,0.0,8.168196703289489e-05,0.02609191745506562,True,15000.0
+4493,dato-native,Truly Native?,2015,AUC,Featured,0.4,273,100,0.11,0.0,0.0006671933151664569,0.30783648544202347,True,10000.0
+4495,how-much-did-it-rain-ii,How Much Did It Rain? II,2015,MAE,Research,0.3,587,100,0.08,0.0,0.0008800802809515216,8.094591485468811,False,500.0
+4504,the-winton-stock-market-challenge,The Winton Stock Market Challenge,2016,WMAE,Featured,0.17,829,100,0.46,0.09090909090909091,0.10979963403076302,1.840603002385606,True,50000.0
+4521,noaa-right-whale-recognition,Right Whale Recognition,2016,MulticlassLoss,Research,0.35,364,100,0.07,0.0,0.029079142394479104,16.501494621369744,False,10000.0
+4571,the-allen-ai-science-challenge,The Allen AI Science Challenge,2016,CategorizationAccuracy,Featured,0.04,170,68,0.07352941176470588,0.0,0.0044061510463935085,2.187043334403671,False,80000.0
+4588,telstra-recruiting-network,Telstra Network Disruptions,2016,MulticlassLoss,Recruitment,0.29,971,100,0.13,0.0,0.002945558412498189,0.11508327059605686,True,0.0
+4594,rossmann-store-sales,Rossmann Store Sales,2015,RootMeanSquarePercentageError,Featured,0.33,3298,329,0.6808510638297872,0.0,0.0023223439348157315,1.5749773215245297,True,35000.0
+4651,airbnb-recruiting-new-user-bookings,Airbnb New User Bookings,2016,NDCG@{K},Recruitment,0.3,1458,144,0.9097222222222222,0.75,0.00034120294094049683,0.42938752727885676,True,0.0
+4654,walmart-recruiting-trip-type-classification,Walmart Recruiting: Trip Type Classification,2015,MulticlassLoss,Recruitment,0.3,1043,104,0.09615384615384616,0.0,0.0017062919098364574,2.451596586309438,False,0.0
+4657,homesite-quote-conversion,Homesite Quote Conversion,2016,AUC,Featured,0.3,1755,175,0.48,0.0,8.36207784475858e-05,0.6885943023770733,True,20000.0
+4699,prudential-life-insurance-assessment,Prudential Life Insurance Assessment,2016,QuadraticWeightedKappa,Featured,0.3,2610,261,0.8160919540229885,0.0,0.0014188002684930169,0.12536220584440425,True,30000.0
+4729,second-annual-data-science-bowl,Second Annual Data Science Bowl,2016,CRPS,Featured,0.01,192,76,0.13157894736842105,0.0,0.0003208363532414771,1.98879067161359,False,200000.0
+4829,yelp-restaurant-photo-classification,Yelp Restaurant Photo Classification,2016,FScoreMicro,Recruitment,0.06,355,100,0.12,0.0,0.001902030263806028,0.047301852114399204,True,0.0
+4852,bnp-paribas-cardif-claims-management,BNP Paribas Cardif Claims Management,2016,LogLoss,Featured,0.33,2920,292,0.1643835616438356,0.0,0.0004526787460177582,0.9235630316859369,True,30000.0
+4853,home-depot-product-search-relevance,Home Depot Product Search Relevance,2016,RMSE,Featured,0.2,2123,212,0.02358490566037736,0.0,0.0003429196528536095,0.48366881307533166,True,40000.0
+4986,santander-customer-satisfaction,Santander Customer Satisfaction,2016,AUC,Featured,0.5,5115,511,0.9863013698630136,0.65,0.0007120091113916861,0.013412787480673165,True,60000.0
+5048,state-farm-distracted-driver-detection,State Farm Distracted Driver Detection,2016,MulticlassLoss,Featured,0.19,1438,143,0.42657342657342656,0.0,0.007842649544338368,0.4050879480225674,True,65000.0
+5056,expedia-hotel-recommendations,Expedia Hotel Recommendations,2016,MAP@{K},Featured,0.33,1971,197,0.3604060913705584,0.0,0.00032606728027414,214.70044238441787,False,25000.0
+5144,ultrasound-nerve-segmentation,Ultrasound Nerve Segmentation,2016,Dice,Featured,0.2,922,100,0.3,0.0,0.007463705178309441,0.3265740863990789,True,100000.0
+5174,avito-duplicate-ads-detection,Avito Duplicate Ads Detection,2016,AUC,Featured,0.5,546,100,0.05,0.0,0.00013848941272653548,38.63250564220434,False,20000.0
+5186,facebook-v-predicting-check-ins,Facebook V: Predicting Check Ins,2016,MAP@{K},Recruitment,0.5,1209,120,0.06666666666666667,0.0,7.610602947287665e-05,14.277526766365343,False,0.0
+5229,draper-satellite-image-chronology,Draper Satellite Image Chronology,2016,MASpearmanR,Featured,0.1,399,100,0.19,0.0,0.02384180133415174,0.0,True,75000.0
+5260,grupo-bimbo-inventory-demand,Grupo Bimbo Inventory Demand,2016,RMSLE,Featured,0.51,1963,196,0.27040816326530615,0.0,0.0031805174385763947,0.299581390779045,True,25000.0
+5261,predicting-red-hat-business-value,Predicting Red Hat Business Value,2016,AUC,Featured,0.3,2260,226,0.2610619469026549,0.0,4.024647965450685e-05,6.506707590243528,False,50000.0
+5325,allstate-claims-severity,Allstate Claims Severity,2016,MAE,Recruitment,0.3,3045,304,0.5,0.0,0.2986448942408391,1.024352117748515,True,0.0
+5340,talkingdata-mobile-user-demographics,TalkingData Mobile User Demographics,2016,MulticlassLoss,Featured,0.3,1680,168,0.10119047619047619,0.0,0.0009262613395692567,11.545887307932581,False,25000.0
+5357,bosch-production-line-performance,Bosch Production Line Performance,2016,MatthewsCorrelationCoefficient,Featured,0.3,1370,137,0.20437956204379562,0.0,0.0039347736839758654,1.4075954249106502,True,30000.0
+5390,melbourne-university-seizure-prediction,Melbourne University AES/MathWorks/NIH Seizure Prediction,2016,AUC,Research,0.3,477,100,0.69,0.0,0.018451794847234734,0.43542224348602215,True,20000.0
+5497,outbrain-click-prediction,Outbrain Click Prediction,2017,MAP@{K},Featured,0.3,978,100,0.0,0.0,6.215892979727866e-05,0.1334604852044202,True,25000.0
+5568,the-nature-conservancy-fisheries-monitoring,The Nature Conservancy Fisheries Monitoring,2017,MulticlassLoss,Featured,0.08,388,228,0.631578947368421,0.0,0.04680975412340506,0.5889325636167354,True,150000.0
+5590,two-sigma-connect-rental-listing-inquiries,Two Sigma Connect: Rental Listing Inquiries,2017,MulticlassLoss,Recruitment,0.4,2480,248,0.13306451612903225,0.0,0.0005867796612674845,1.8286294788218584,True,0.0
+5916,dstl-satellite-imagery-feature-detection,Dstl Satellite Imagery Feature Detection,2017,JaccardDSTLParallel,Featured,0.01,419,100,0.5,0.0,0.006028775166308069,2.214077979023888,False,100000.0
+6004,data-science-bowl-2017,Data Science Bowl 2017,2017,LogLoss,Featured,0.01,394,197,0.5228426395939086,0.0,0.017994147746554136,0.07892628120129426,True,1000000.0
+6049,youtube8m,Google Cloud & YouTube-8M Video Understanding Challenge,2017,GoogleGlobalAP,Featured,0.5,655,100,0.02,0.0,7.587346954550306e-05,49.67519621081248,False,100000.0
+6116,noaa-fisheries-steller-sea-lion-population-count,NOAA Fisheries Steller Sea Lion Population Count,2017,MCRMSE,Featured,0.12,385,100,0.07,0.0,0.3533203831974821,4.676876668014626,False,25000.0
+6243,intel-mobileodt-cervical-cancer-screening,Intel & MobileODT Cervical Cancer Screening,2017,MulticlassLoss,Featured,0.13,260,100,0.99,0.9090909090909091,0.07801490985767333,0.42481893290705064,True,100000.0
+6277,quora-question-pairs,Quora Question Pairs,2017,LogLoss,Featured,0.06,3295,329,0.00911854103343465,0.0,0.0001456018856504108,6.18589597784296,False,25000.0
+6322,planet-understanding-the-amazon-from-space,Planet: Understanding the Amazon from Space,2017,FScoreBetaMicro,Featured,0.66,936,100,0.34,0.0,0.0005393115862846115,0.43937126456992137,True,60000.0
+6392,sberbank-russian-housing-market,Sberbank Russian Housing Market,2017,RMSLE,Featured,0.35,3264,326,0.5,0.0,0.0016364849031872684,5.119216160313611,False,25000.0
+6565,mercedes-benz-greener-manufacturing,Mercedes-Benz Greener Manufacturing,2017,R2Score,Featured,0.19,3823,381,1.0,1.0,0.005706599175633593,0.09205648420593741,True,25000.0
+6644,basket-analysis,Market Basket Analysis,2017,FScoreMicro,Featured,0.33,2621,262,0.5877862595419847,0.0,0.00037217069164848394,2.5283778193280773,False,25000.0
+6649,zillow-prize-1,Zillow Prize: Zillow’s Home Value Prediction (Zestimate),2018,ZillowMAE,Featured,0.51,3770,376,0.44148936170212766,0.23529411764705882,0.00011996464426965011,1.0641768831247267,True,1200000.0
+6818,humpback-whale-identification,Humpback Whale Identification,2019,MAP@{K},Featured,0.2,2120,212,0.07547169811320754,0.0,0.001884612388710928,0.5332639961206799,True,25000.0
+6927,carvana-image-masking-challenge,Carvana Image Masking Challenge,2017,Dice,Featured,0.01,734,100,0.14,0.0,9.990033511660944e-06,0.059435350698077496,True,25000.0
+7042,text-normalization-challenge-english-language,Text Normalization Challenge - English Language,2017,CategorizationAccuracy,Research,0.01,260,100,0.28,0.0,0.00011630179808079604,1.4352848797680993,True,25000.0
+7043,text-normalization-challenge-russian-language,Text Normalization Challenge - Russian Language,2017,CategorizationAccuracy,Research,0.01,162,64,0.125,0.0,0.00012434099005007143,14.631617328686806,False,25000.0
+7082,porto-seguro-safe-driver-prediction,Porto Seguro’s Safe Driver Prediction,2017,NormalizedGini,Featured,0.3,5156,515,0.7572815533980582,0.7,0.001142977966611578,2.49862344850029,False,25000.0
+7115,cdiscount-image-classification-challenge,Cdiscount’s Image Classification Challenge,2017,CategorizationAccuracy,Featured,0.3,626,100,0.04,0.0,0.0001914376555730131,11.244891810432458,False,35000.0
+7277,recruit-restaurant-visitor-forecasting,Recruit Restaurant Visitor Forecasting,2018,RMSLE,Featured,0.13,2148,214,0.5607476635514018,0.0,0.0024327281604869574,1.131305794775234,True,25000.0
+7380,statoil-iceberg-classifier-challenge,Statoil/C-CORE Iceberg Classifier Challenge,2018,LogLoss,Featured,0.08,3330,333,0.5015015015015015,0.0,0.004398363635253945,0.7449527236698504,True,50000.0
+7391,favorita-grocery-sales-forecasting,Corporación Favorita Grocery Sales Forecasting,2018,NWRMSLE,Featured,0.31,1671,167,0.7065868263473054,0.0,0.0019093194647173618,1.9767741706671647,False,30000.0
+7456,landmark-recognition-challenge,Google Landmark Recognition Challenge,2018,GoogleGlobalAP,Research,0.33,476,100,0.22,0.0,0.013147979609300213,1.0653133528032654,True,2500.0
+7559,mercari-price-suggestion-challenge,Mercari Price Suggestion Challenge,2018,RMSLE,Featured,0.2,2380,237,0.02109704641350211,0.0,0.00022295459890844972,50.097134771754206,False,100000.0
+7634,tensorflow-speech-recognition-challenge,TensorFlow Speech Recognition Challenge,2018,CategorizationAccuracy,Featured,0.02,1313,131,0.061068702290076333,0.0,0.00034838595344890733,0.33717605900247827,True,25000.0
+7878,trackml-particle-identification,TrackML Particle Tracking Challenge,2018,TrackML,Featured,0.29,651,100,0.0,0.0,0.0007779691520781305,24.16342927864815,False,25000.0
+7968,google-quest-challenge,Google QUEST Q&A Labeling,2020,MCSpearmanR,Featured,0.13,1571,157,0.05732484076433121,0.0,0.005671217584226824,0.36245738682135814,True,25000.0
+8076,jigsaw-toxic-comment-classification-challenge,Toxic Comment Classification Challenge,2018,MCAUC,Featured,0.1,4539,452,0.035398230088495575,0.0,3.8767941267287024e-05,8.655962787768468,False,35000.0
+8078,sp-society-camera-model-identification,IEEE's Signal Processing Society - Camera Model Identification,2018,WeightedCategorizationAccuracy,Featured,0.36,580,100,0.57,0.0,0.004193426055148239,0.3974474915613307,True,25000.0
+8396,landmark-retrieval-challenge,Google Landmark Retrieval Challenge,2018,MAP@{K},Research,0.01,209,83,0.0,0.0,0.002787379386124847,6.611669482924275,False,2500.0
+8540,talkingdata-adtracking-fraud-detection,TalkingData AdTracking Fraud Detection Challenge,2018,AUC,Featured,0.18,3943,394,0.5,0.0,0.000141749357657757,1.38798775665165,True,25000.0
+8586,avito-demand-prediction,Avito Demand Prediction Challenge,2018,RMSE,Featured,0.31,1868,186,0.07526881720430108,0.0,0.00022100409566320946,11.44676909397889,False,25000.0
+9120,home-credit-default-risk,Home Credit Default Risk,2018,AUC,Featured,0.2,7176,717,0.8549511854951185,0.0,0.001524871105983859,0.05461758974928094,True,70000.0
+9301,youtube8m-2018,The 2nd YouTube-8M Video Understanding Challenge,2018,GoogleGlobalAP,Featured,0.25,312,100,0.02,0.0,0.00010458294378995437,24.75604613676471,False,25000.0
+9717,santander-value-prediction-challenge,Santander Value Prediction Challenge,2018,RMSLE,Featured,0.09,4463,446,0.15022421524663676,0.0,0.0020849816398877097,1.9337539340621221,True,60000.0
+9949,google-ai-open-images-object-detection-track,Google AI Open Images - Object Detection Track,2018,OpenImagesObjectDetectionAP,Featured,0.2,452,100,0.01,0.0,0.0032476716614897325,0.07104795040011722,True,30000.0
+9951,google-ai-open-images-visual-relationship-track,Google AI Open Images - Visual Relationship Track,2018,OpenImagesVisualRelations,Featured,0.3,231,92,0.07608695652173914,0.0,0.011496588313100095,4.205715054772517,False,20000.0
+9988,airbus-ship-detection,Airbus Ship Detection Challenge,2018,IntersectionOverUnionObjectSegmentationBeta,Featured,0.07,878,100,0.84,0.0,0.00272347372678368,0.05634633674469589,True,60000.0
+9993,pku-autonomous-driving,Peking University/Baidu - Autonomous Driving,2020,PKUAutoDrivingAP,Featured,0.05,864,100,0.13,0.0,0.0015031123185633053,5.597341187613123,False,25000.0
+9994,ashrae-energy-prediction,ASHRAE - Great Energy Predictor III,2019,RMSLE,Featured,0.49,3591,360,0.9527777777777777,0.0,0.006831528526493239,0.08758184250283264,True,25000.0
+10151,tgs-salt-identification-challenge,TGS Salt Identification Challenge,2018,IntersectionOverUnionObjectSegmentation,Featured,0.33,3219,321,0.2834890965732087,0.0,0.005491865183120175,0.10242914307116809,True,100000.0
+10200,quickdraw-doodle-recognition,"Quick, Draw! Doodle Recognition Challenge",2018,MAP@{K},Featured,0.09,1309,130,0.038461538461538464,0.0,0.00038280166614762675,3.9320327103335333,False,25000.0
+10338,rsna-pneumonia-detection-challenge,RSNA Pneumonia Detection Challenge,2018,RSNAObjectDetectionAP,Featured,0.01,344,149,0.33557046979865773,0.0,0.0035509960428993788,1.954351664201372,True,30000.0
+10384,PLAsTiCC-2018,PLAsTiCC Astronomical Classification,2018,WeightedMulticlassLoss,Featured,0.33,1089,108,0.10185185185185185,0.0,0.0044275655776269286,3.231071325625181,False,25000.0
+10385,santander-customer-transaction-prediction,Santander Customer Transaction Prediction,2019,AUC,Featured,0.25,8751,874,0.6132723112128147,0.0,0.0002958668293664807,0.7099574720220748,True,65000.0
+10386,inclusive-images-challenge,Inclusive Images Challenge,2018,FScoreBetaMicro,Research,0.01,109,100,0.09,0.0,0.0098934428903725,1.7959611952905168,True,25000.0
+10418,human-protein-atlas-image-classification,Human Protein Atlas Image Classification,2019,FScoreMacro,Featured,0.29,2160,216,0.6851851851851852,0.0,0.011556511829055099,1.917929050293314,True,37000.0
+10445,elo-merchant-category-recommendation,Elo Merchant Category Recommendation,2019,RMSE,Featured,0.3,4110,411,0.5060827250608273,0.0,0.0052078582011982405,2.1971847332499475,False,50000.0
+10684,vsb-power-line-fault-detection,VSB Power Line Fault Detection,2019,MatthewsCorrelationCoefficient,Featured,0.57,1445,143,1.0,1.0,0.0903807711546532,0.04401913129427853,True,25000.0
+10737,quora-insincere-questions-classification,Quora Insincere Questions Classification,2019,FScore_1 (deprecated),Featured,0.15,1396,402,0.8582089552238806,0.16666666666666666,0.0021958805830827937,0.21736053042071624,True,25000.0
+11000,LANL-Earthquake-Prediction,LANL Earthquake Prediction,2019,MAE,Research,0.13,4516,450,0.96,0.5263157894736842,0.07003833935249483,0.43992411522889097,True,50000.0
+11836,landmark-recognition-2019,Google Landmark Recognition 2019,2019,GoogleGlobalAP,Research,0.35,176,100,0.04,0.0,0.015801491305456862,1.0242471103243265,True,25000.0
+11838,landmark-retrieval-2019,Google Landmark Retrieval 2019,2019,MAP@{K},Research,0.01,110,57,0.0,0.0,0.0009521120055818687,26.07019884872836,False,25000.0
+12716,youtube8m-2019,The 3rd YouTube-8M Video Understanding Challenge,2019,YT8M_MeanAveragePrecisionAtK,Research,0.2,282,100,0.0,0.0,0.0013184187747311924,5.095569562204794,False,25000.0
+13032,imaterialist-fashion-2019-FGVC6,iMaterialist (Fashion) 2019 at FGVC6,2019,IntersectionOverUnionObjectSegmentationWithClassification,Research,0.35,241,96,0.15625,0.0,0.0018069622860293747,2.1841462517425567,False,0.0
+13333,understanding_cloud_organization,Understanding Clouds from Satellite Images,2019,Dice,Research,0.25,1531,153,0.5163398692810458,0.0,0.001556968302568527,0.05156673427254451,True,10000.0
+13451,rsna-intracranial-hemorrhage-detection,RSNA Intracranial Hemorrhage Detection,2019,WeightedMeanColumnwiseLogLoss,Featured,0.01,432,134,1.0,1.0,0.0139053082919916,0.07205587751243898,True,25000.0
+13836,cassava-leaf-disease-classification,Cassava Leaf Disease Classification,2021,CategorizationAccuracy,Research,0.31,3900,390,0.9717948717948718,0.35294117647058826,0.001935110998310625,4.607012255318011,False,18000.0
+14239,instant-gratification,Instant Gratification,2019,AUC,Featured,0.5,1818,181,0.2430939226519337,0.0,0.0003899162035523313,0.03608370558230695,True,5000.0
+14241,severstal-steel-defect-detection,Severstal: Steel Defect Detection,2019,Dice,Featured,0.32,2427,241,0.91701244813278,0.35714285714285715,0.002734715003595088,0.31180036334742844,True,120000.0
+14242,ieee-fraud-detection,IEEE-CIS Fraud Detection,2019,AUC,Research,0.2,6351,635,0.5669291338582677,0.0,0.001148485799477613,1.4575806933447588,True,20000.0
+14313,champs-scalar-coupling,Predicting Molecular Properties,2019,GroupMeanLogMAE,Featured,0.28,2737,273,0.003663003663003663,0.0,0.0014618353446572618,11.070536942848618,False,30000.0
+14315,open-images-2019-object-detection,Open Images 2019 - Object Detection,2019,OpenImagesObjectDetectionAP,Research,0.2,558,100,0.01,0.0,0.004674357815931016,1.1771927308080952,True,25000.0
+14316,open-images-2019-visual-relationship,Open Images 2019 - Visual Relationship,2019,OpenImagesVisualRelations,Research,0.3,200,80,0.2125,0.0,0.01986472816963388,0.9982251166238094,True,25000.0
+14420,recursion-cellular-image-classification,Recursion Cellular Image Classification,2019,CategorizationAccuracy,Research,0.22,865,100,0.13,0.0,0.015153720559603883,0.05974476846064813,True,13000.0
+14652,siim-acr-pneumothorax-segmentation,SIIM-ACR Pneumothorax Segmentation,2019,SIIMDice,Featured,0.01,350,147,0.19047619047619047,0.0,0.0011432022426110097,1.1984050254034286,True,30000.0
+14774,aptos2019-blindness-detection,APTOS 2019 Blindness Detection,2019,QuadraticWeightedKappa,Featured,0.15,2928,291,0.9140893470790378,0.0,0.006486215547782298,0.2803756493104027,True,50000.0
+14897,bengaliai-cv19,Bengali.AI Handwritten Grapheme Classification,2020,WeightedCategorizationAccuracy,Research,0.46,2059,205,0.9317073170731708,0.0,0.008505803376373832,0.8594799353417957,True,10000.0
+15043,open-images-2019-instance-segmentation,Open Images 2019 - Instance Segmentation,2019,OpenImagesObjDetectionSegmentationAP,Research,0.2,193,77,0.06493506493506493,0.0,0.005459136792475694,0.7915089703684748,True,25000.0
+15062,generative-dog-images,Generative Dog Images,2019,PostProcessorKernel,Research,0.5,921,100,0.76,0.0,8.82891346616489,0.11878792407822694,True,10000.0
+15768,3d-object-detection-for-autonomous-vehicles,Lyft 3D Object Detection for Autonomous Vehicles,2019,Lyft3DObjectDetectionAP,Featured,0.3,546,100,0.01,0.0,0.00130551031683757,10.154354941385616,False,25000.0
+16245,trends-assessment-prediction,TReNDS Neuroimaging,2020,WMAE,Research,0.48,1047,104,0.40384615384615385,0.0,0.00028700989109189544,1.5733904677124926,True,25000.0
+16295,tweet-sentiment-extraction,Tweet Sentiment Extraction,2020,Jaccard,Featured,0.3,2225,222,0.8288288288288288,0.0,0.0024544128741500635,0.5848966506551626,True,15000.0
+16531,data-science-bowl-2019,2019 Data Science Bowl,2020,QuadraticWeightedKappa,Featured,0.14,3493,349,0.7621776504297995,0.0,0.006586665243082619,0.7283171138228941,True,160000.0
+18045,liverpool-ion-switching,University of Liverpool - Ion Switching,2020,FScoreMacro,Research,0.3,2618,261,0.7279693486590039,0.0,0.0002802518891124166,95.82883910000677,False,25000.0
+18599,m5-forecasting-accuracy,M5 Forecasting - Accuracy,2020,M5_WRMSSE,Featured,0.5,5558,553,1.0,1.0,1.0031271836122349,0.007702294789213526,True,50000.0
+18600,m5-forecasting-uncertainty,M5 Forecasting - Uncertainty,2020,WeightedRowwisePinballLoss,Featured,0.5,907,100,1.0,1.0,0.04904005544609304,0.09642898589464076,True,50000.0
+19018,jigsaw-multilingual-toxic-comment-classification,Jigsaw Multilingual Toxic Comment Classification,2020,AUC,Featured,0.3,1621,162,0.2222222222222222,0.0,0.0001567982314433409,16.896488171561245,False,50000.0
+19231,landmark-recognition-2020,Google Landmark Recognition 2020,2020,GoogleGlobalAP,Research,0.34,736,100,0.14,0.0,0.006402031454593609,3.4873625915060398,False,25000.0
+19596,birdsong-recognition,Cornell Birdcall Identification,2020,FScoreBetaMicro,Research,0.27,1390,139,0.2517985611510791,0.0,0.006632442103341827,0.5712388073717762,True,25000.0
+19988,lish-moa,Mechanisms of Action (MoA) Prediction,2020,MeanColumnwiseLogLoss,Research,0.25,4373,436,0.8211009174311926,0.0,2.626276585261437e-05,0.3486574551899116,True,30000.0
+19989,global-wheat-detection,Global Wheat Detection,2020,RSNAObjectDetectionAP,Research,0.62,1742,224,0.9241071428571429,0.07142857142857142,0.013864895228053311,0.12761496480966053,True,15000.0
+19990,lyft-motion-prediction-autonomous-vehicles,Lyft Motion Prediction for Autonomous Vehicles,2020,PostProcessorKernel,Featured,0.5,935,100,0.09,0.0,0.1994632151498222,3.6999441179318424,False,30000.0
+19991,alaska2-image-steganalysis,ALASKA2 Image Steganalysis,2020,WeightedAUC,Research,0.2,1095,109,0.1559633027522936,0.0,0.0035922251604713546,1.0509981513948234,True,25000.0
+20270,siim-isic-melanoma-classification,SIIM-ISIC Melanoma Classification,2020,MCAUC,Featured,0.3,3308,330,0.9515151515151515,0.0,0.00350370409809788,0.16001530281988047,True,30000.0
+20604,osic-pulmonary-fibrosis-progression,OSIC Pulmonary Fibrosis Progression,2020,LaplaceLogLikelihood,Featured,0.01,2097,208,0.5,0.0,0.0017295731466114616,0.37545640516358636,True,55000.0
+21651,riiid-test-answer-prediction,Riiid Answer Correctness Prediction,2021,AUC,Featured,0.2,3406,333,0.03903903903903904,0.0,0.00020657655670097816,7.018038802696288,False,100000.0
+21669,rfcx-species-audio-detection,Rainforest Connection Species Audio Detection,2021,WeightedLabelRankingAveragePrecision,Research,0.21,1143,114,0.08771929824561403,0.0,0.0027845427585969046,1.2844373093840207,True,15000.0
+22111,stanford-covid-vaccine,OpenVaccine: COVID-19 mRNA Vaccine Degradation Prediction,2020,MWCRMSE,Research,0.09,1636,163,0.4662576687116564,0.0,0.0008741128984436638,0.7833727374497788,True,25000.0
+22422,bms-molecular-translation,Bristol-Myers Squibb – Molecular Translation,2021,LevenshteinMean,Featured,0.25,874,100,0.0,0.0,0.0030758870012457078,5.004510699732286,False,50000.0
+22559,indoor-location-navigation,Indoor Location & Navigation,2021,IndoorLocalization,Research,0.15,1170,117,0.042735042735042736,0.0,0.09761755053952702,7.188809981845589,False,10000.0
+22804,nfl-impact-detection,NFL 1st and Future - Impact Detection,2021,PostProcessorKernelDesc,Featured,0.5,459,100,0.68,0.0,0.041336728744939245,1.0837237301103082,True,75000.0
+22962,happy-whale-and-dolphin,Happywhale - Whale and Dolphin Identification,2022,MAP@{K},Research,0.24,1588,158,0.06962025316455696,0.0,0.0031877749211499775,0.9953043714337301,True,25000.0
+22990,hubmap-kidney-segmentation,HuBMAP - Hacking the Kidney,2021,Dice,Research,0.33,1200,120,1.0,1.0,0.006313064857586156,0.12346886901772156,True,60000.0
+23249,g2net-gravitational-wave-detection,G2Net Gravitational Wave Detection,2021,AUC,Research,0.16,1219,121,0.09917355371900827,0.0,0.00023652671249358012,10.116329044087951,False,15000.0
+23652,seti-breakthrough-listen,SETI Breakthrough Listen - E.T. Signal Search,2021,AUC,Research,0.2,768,99,0.24242424242424243,0.0,0.001114153148474598,139.8025742330735,False,15000.0
+23823,hpa-single-cell-image-classification,Human Protein Atlas - Single Cell Classification,2021,OpenImagesObjDetectionSegmentationAP,Featured,0.31,757,100,0.1,0.0,0.013717320066103211,0.9782610375220356,True,25000.0
+23870,ranzcr-clip-catheter-line-classification,RANZCR CLiP - Catheter and Line Position Challenge,2021,MCAUC,Featured,0.25,1547,154,0.4025974025974026,0.0,0.0006585344919790275,0.4481298389092638,True,50000.0
+24286,shopee-product-matching,Shopee - Price Match Guarantee,2021,FScoreMicro,Featured,0.4,2426,241,0.2946058091286307,0.0,0.0012939930124336852,0.630926179426097,True,30000.0
+24800,vinbigdata-chest-xray-abnormalities-detection,VinBigData Chest X-ray Abnormalities Detection,2021,OpenImagesObjectDetectionAP,Featured,0.1,1275,127,0.41732283464566927,0.0,0.012765483377339628,0.5491839747954773,True,50000.0
+25383,petfinder-pawpularity-score,PetFinder.my - Pawpularity Contest,2022,RMSE,Research,0.25,3537,350,0.8628571428571429,0.0,0.05012549830634363,0.4670358584685161,True,25000.0
+25914,commonlitreadabilityprize,CommonLit Readability Prize,2021,RMSE,Featured,0.3,3633,364,0.3434065934065934,0.0,0.0018833214137890777,0.358934995395644,True,60000.0
+25925,coleridgeinitiative-show-us-the-data,Coleridge Initiative - Show US the Data,2021,JaccardFbeta,Featured,0.12,1610,161,0.36024844720496896,0.0,0.031695325188352774,0.038410851189942835,True,90000.0
+25954,birdclef-2021,BirdCLEF 2021 - Birdcall Identification,2021,FScoreBetaMicro,Research,0.35,816,100,0.6,0.0,0.015815843546401465,0.24678266948744407,True,5000.0
+26680,siim-covid19-detection,SIIM-FISABIO-RSNA COVID-19 Detection,2021,OpenImagesObjectDetectionAP,Featured,0.29,1305,130,0.2,0.0,0.0046163462874220336,0.02761369014135157,True,100000.0
+26933,google-smartphone-decimeter-challenge,Google Smartphone Decimeter Challenge,2021,SmartphoneDecimeter,Research,0.53,810,100,0.66,0.0,0.29577843482519894,0.5457054618082596,True,10000.0
+27935,jigsaw-toxic-severity-rating,Jigsaw Rate Severity of Toxic Comments,2022,JigsawAgreementWithAnnotators,Featured,0.05,2301,228,1.0,1.0,0.008756632437069867,0.0345626669171579,True,50000.0
+29594,ventilator-pressure-prediction,Google Brain - Ventilator Pressure Prediction,2021,MAE,Research,0.19,2605,260,0.12307692307692308,0.0,0.0005751907260378255,27.30778640026089,False,7500.0
+29653,rsna-miccai-brain-tumor-radiogenomic-classification,RSNA-MICCAI Brain Tumor Radiogenomic Classification,2021,AUC,Featured,0.22,1555,155,0.9870967741935484,0.8461538461538461,0.02210806015861878,0.13262934149091968,True,30000.0
+29761,landmark-retrieval-2021,Google Landmark Retrieval 2021,2021,MAP@{K},Research,0.33,263,100,0.23,0.0,0.006508945151246111,1.1607055521082774,True,0.0
+29762,landmark-recognition-2021,Google Landmark Recognition 2021,2021,GoogleGlobalAP,Research,0.48,383,100,0.25,0.0,0.011712224457920766,1.875400954647924,True,0.0
+30060,chaii-hindi-and-tamil-question-answering,chaii - Hindi and Tamil Question Answering,2021,Jaccard,Research,0.4,943,100,0.65,0.2727272727272727,0.015157418168157334,0.5525890626523801,True,10000.0
+30198,nfl-health-and-safety-helmet-assignment,NFL Health & Safety - Helmet Assignment,2021,NFLHelmetIdentification,Featured,0.23,825,100,0.28,0.0,0.024056924137195578,1.6375202706198568,True,100000.0
+30201,sartorius-cell-instance-segmentation,Sartorius - Cell Instance Segmentation,2021,IntersectionOverUnionObjectSegmentation,Featured,0.41,1505,150,0.17333333333333334,0.0,0.0023330621102588267,0.8678574850089665,True,75000.0
+31254,h-and-m-personalized-fashion-recommendations,H&M Personalized Fashion Recommendations,2022,MAP@{K},Featured,0.01,2952,299,0.04013377926421405,0.0,3.712457474472454e-05,13.839280646575695,False,50000.0
+31703,tensorflow-great-barrier-reef,TensorFlow - Help Protect the Great Barrier Reef,2022,CSIROObjectDetectionFBeta,Research,0.25,2025,202,0.995049504950495,0.9285714285714286,0.03699692151916365,0.5981223077998934,True,150000.0
+31779,feedback-prize-2021,Feedback Prize - Evaluating Student Writing,2022,TextOverlapFBeta,Featured,0.39,2058,205,0.0,0.0,0.0025328748152321084,5.006147391846884,False,160000.0
+33246,birdclef-2022,BirdCLEF 2022,2022,WeightedCategorizationAccuracy,Research,0.16,801,100,0.01,0.0,0.017902966404851485,0.49468450243601514,True,10000.0
+33607,nbme-score-clinical-patient-notes,NBME - Score Clinical Patient Notes,2022,MedicalBoardFBeta,Featured,0.33,1471,147,0.4557823129251701,0.0,0.0008431712110861231,0.28124238184888395,True,50000.0
+33657,us-patent-phrase-to-phrase-matching,U.S. Patent Phrase to Phrase Matching,2022,PearsonCorrelationCoefficient,Featured,0.24,1889,187,0.8609625668449198,0.0,0.0010141029736952124,0.6228320009362229,True,25000.0
+34547,hubmap-organ-segmentation,HuBMAP + HPA - Hacking the Human Body,2022,Dice,Research,0.55,1174,117,0.17094017094017094,0.0,0.005194831769589847,0.3250221555281601,True,60000.0
+34970,image-matching-challenge-2022,Image Matching Challenge 2022,2022,ImageMatchingChallengeMaa,Research,0.51,642,100,0.06,0.0,0.004184427329527112,0.31819389693798267,True,10000.0
+35308,feedback-prize-effectiveness,Feedback Prize - Predicting Effective Arguments,2022,MulticlassLoss,Featured,0.4,1557,155,0.09032258064516129,0.0,0.0031422032907429177,0.05632012305742221,True,55000.0
+35332,amex-default-prediction,American Express - Default Prediction,2022,AmexGiniAndPercentageCaptureX,Featured,0.51,4874,487,0.6652977412731006,0.0,0.0004919182172719036,0.8085285717088706,True,100000.0
+35476,foursquare-location-matching,Foursquare - Location Matching,2022,Jaccard,Featured,0.25,1079,107,0.009345794392523364,0.0,0.00017818144554282013,28.50081117813624,False,25000.0
+35779,smartphone-decimeter-2022,Google Smartphone Decimeter Challenge 2022,2022,SmartphoneDecimeter,Research,0.8,573,102,0.10784313725490197,0.0,0.2328532556744801,1.1598006006185126,True,10000.0
+36363,rsna-2022-cervical-spine-fracture-detection,RSNA 2022 Cervical Spine Fracture Detection,2022,WeightedMeanColumnwiseLogLoss,Featured,0.28,883,99,0.0707070707070707,0.0,0.02109284664001228,1.6219330831981091,True,30000.0
+36414,google-universal-image-embedding,Google Universal Image Embedding,2022,PostProcessorKernelDesc,Research,0.5,1022,102,0.0,0.0,0.008063148360674467,2.267867853205587,False,50000.0
+37077,g2net-detecting-continuous-gravitational-waves,G2Net Detecting Continuous Gravitational Waves,2023,AUC,Research,0.24,936,100,0.52,0.0,0.004346307283894832,1.9125717325694884,True,25000.0
+37190,novozymes-enzyme-stability-prediction,Novozymes Enzyme Stability Prediction,2023,SpearmanR,Featured,0.5,2482,247,0.9433198380566802,0.0,0.0050331974439757985,0.2912527653231423,True,25000.0
+37333,mayo-clinic-strip-ai,Mayo Clinic - STRIP AI,2022,WeightedMulticlassLoss,Research,0.07,888,99,0.5959595959595959,0.9090909090909091,0.01682125462013281,0.25476651915179155,True,10000.0
+38128,open-problems-multimodal,Open Problems - Multimodal Single-Cell Integration,2022,MeanPearsonOld,Featured,0.42,1220,122,0.16393442622950818,0.0,0.0007686079023152195,1.3282355991028367,True,25000.0
+38321,feedback-prize-english-language-learning,Feedback Prize - English Language Learning,2022,MWCRMSE,Featured,0.26,2654,265,0.5471698113207547,0.26666666666666666,0.0010322600302069339,0.2646654516373674,True,55000.0
+38760,otto-recommender-system,OTTO – Multi-Objective Recommender System,2023,WeightedRecall@{K},Featured,0.33,2574,257,0.0622568093385214,0.0,0.00037105945665374664,1.5162773837608123,True,30000.0
+39272,rsna-breast-cancer-detection,RSNA Screening Mammography Breast Cancer Detection,2023,ProbFScoreBetaMicro,Featured,0.28,1687,168,0.3869047619047619,0.0,0.02933327394768638,0.6682422029225169,True,50000.0
+39585,learning-equality-curriculum-recommendations,Learning Equality - Curriculum Recommendations,2023,FScoreBetaMicro,Featured,0.3,1057,105,0.01904761904761905,0.0,0.003629977367635597,2.675668243061457,False,55000.0
+39763,waveform-inversion,Yale/UNC-CH - Geophysical Waveform Inversion,2025,39243586,Research,0.25,1365,136,0.0,0.0,0.03126226970876935,23.38310400321434,False,50000.0
+40277,nfl-player-contact-detection,1st and Future - Player Contact Detection,2023,MatthewsCorrelationCoefficient,Featured,0.45,939,100,0.24,0.0,0.005778224886510315,0.32736576913485455,True,100000.0
+41880,tlvmc-parkinsons-freezing-gait-prediction,Parkinson's Freezing of Gait Prediction,2023,34817366,Research,0.32,1379,137,0.9562043795620438,0.5,0.04040108614438308,1.5623208330091354,True,100000.0
+43873,benetech-making-graphs-accessible,Benetech - Making Graphs Accessible,2023,BenetechMixedMatch,Featured,0.39,608,99,0.3434343434343434,0.0,0.04057294456082116,0.15720862961590967,True,50000.0
+44224,birdclef-2023,BirdCLEF 2023,2023,39078087,Research,0.35,1189,118,0.2457627118644068,0.0,0.003971499058304618,0.05795705464855818,True,50000.0
+45533,predict-student-performance-from-game-play,Predict Student Performance from Game Play,2023,FScoreMacro,Featured,0.41,2051,205,0.9121951219512195,0.0,0.0020028943115314017,0.31760092576035315,True,55000.0
+45867,UBC-OCEAN,UBC Ovarian Cancer Subtype Classification and Outlier Detection (UBC-OCEAN),2024,39244032,Research,0.22,1326,132,0.6515151515151515,0.0,0.02617469828458345,1.840490009359126,True,50000.0
+45917,stable-diffusion-image-to-prompts,Stable Diffusion - Image to Prompts,2023,MeanCosineSimilarity,Featured,0.2,1231,123,0.04065040650406504,0.0,0.0005188585061165161,21.897154129085223,False,50000.0
+46105,asl-signs,Google - Isolated Sign Language Recognition,2023,PostProcessorKernelDesc,Research,0.5,1165,116,0.33620689655172414,0.0,0.005036831604312295,0.9208531921953211,True,100000.0
+49349,image-matching-challenge-2023,Image Matching Challenge 2023,2023,37085174,Research,0.44,494,100,0.19,0.0,0.018442708384470582,0.4627763185378784,True,50000.0
+50160,home-credit-credit-risk-model-stability,Home Credit - Credit Risk Model Stability,2024,47057943,Featured,0.3,3856,385,0.8649350649350649,0.0,0.00544946681058483,0.4342317218444201,True,105000.0
+51294,stanford-ribonanza-rna-folding,Stanford Ribonanza RNA Folding,2023,39243586,Research,0.02,755,99,0.47474747474747475,0.0,0.0004478629025090515,1.238251298054826,True,100000.0
+51753,google-research-identify-contrails-reduce-global-warming,Google Research - Identify Contrails to Reduce Global Warming,2023,38195349,Research,0.15,954,100,0.32,0.0,0.003730742492969362,0.3433178617364144,True,50000.0
+52254,rsna-2023-abdominal-trauma-detection,RSNA 2023 Abdominal Trauma Detection,2023,41308515,Featured,0.36,1125,112,0.26785714285714285,0.0,0.01648427430826855,0.22193219396471348,True,50000.0
+52279,hubmap-hacking-the-human-vasculature,HuBMAP - Hacking the Human Vasculature,2023,OpenImagesObjDetectionSegmentationAP,Research,0.28,1021,106,0.2641509433962264,0.0,0.050197642731846764,0.012726308493395452,True,50000.0
+52324,bengaliai-speech,Bengali.AI Speech Recognition,2023,40581166,Research,0.46,744,99,0.21212121212121213,0.0,0.008126039772794842,4.899441517183717,False,53000.0
+52784,icr-identify-age-related-conditions,ICR - Identifying Age-Related Conditions,2023,WeightedMulticlassLoss,Featured,0.42,6430,641,0.9656786271450858,0.0,0.004441381197851786,4.412905677860478,False,60000.0
+52950,asl-fingerspelling,Google - American Sign Language Fingerspelling Recognition,2023,PostProcessorKernelDesc,Research,0.5,1314,131,0.07633587786259542,0.0,0.004187928718277466,4.6348785174379294,False,200000.0
+53482,commonlit-evaluate-student-summaries,CommonLit - Evaluate Student Summaries,2023,MWCRMSE,Featured,0.13,2064,208,0.27884615384615385,0.0,0.0045569302986515495,0.44702480867992206,True,60000.0
+53666,child-mind-institute-detect-sleep-states,Child Mind Institute - Detect Sleep States,2023,42595776,Featured,0.25,1877,187,0.10160427807486631,0.0,0.008343624101081129,0.24619114074905288,True,50000.0
+54662,kaggle-llm-science-exam,Kaggle - LLM Science Exam,2023,MAP@{K},Featured,0.2,2664,266,0.943609022556391,0.0,0.00304502916042834,0.4448528748550456,True,50000.0
+56537,leap-atmospheric-physics-ai-climsim,LEAP - Atmospheric Physics using AI (ClimSim),2024,39243596,Research,0.2,693,100,0.01,0.0,0.0006702375737081327,3.9792896536692055,False,50000.0
+58266,predict-ai-model-runtime,Google - Fast or Slow? Predict AI Model Runtime,2023,42603795,Research,0.5,616,100,0.29,0.0,0.030768915425479385,0.3710350157504333,True,50000.0
+59093,hms-harmful-brain-activity-classification,HMS - Harmful Brain Activity Classification,2024,47852869,Research,0.35,2767,274,0.072992700729927,0.0,0.0054255875508729115,0.2642035452864411,True,50000.0
+59094,open-problems-single-cell-perturbations,Open Problems – Single-Cell Perturbations,2023,WRRMSE,Featured,0.39,1097,107,0.4953271028037383,1.0,0.01500262526718419,0.02581144124445378,True,100000.0
+59156,MABe-mouse-behavior-detection,MABe Challenge - Social Action Recognition in Mice,2025,88245199,Research,0.32,1412,136,0.0,0.0,0.009145374318743219,4.837106173138139,False,50000.0
+59291,linking-writing-processes-to-writing-quality,Linking Writing Processes to Writing Quality,2024,39243534,Featured,0.5,1876,185,0.08648648648648649,1.0,0.003990146670340205,0.03359889882099307,True,55000.0
+59575,uspto-explainable-ai,USPTO - Explainable AI for Patent Professionals,2024,52119059,Featured,0.28,571,100,0.12,0.0,0.002015623433037014,0.13009258466790355,True,50000.0
+61446,blood-vessel-segmentation,SenNet + HOA - Hacking the Human Vasculature in 3D,2024,45372968,Research,0.67,1149,114,0.9473684210526315,0.5,0.08060342669701295,0.22512885628201143,True,80000.0
+61542,llm-detect-ai-generated-text,LLM - Detect AI Generated Text,2024,39244492,Featured,0.46,4358,438,0.8310502283105022,0.0,0.011896649322020876,0.3708380386245148,True,110000.0
+63056,isic-2024-challenge,ISIC 2024 - Skin Cancer Detection with 3D-TBP,2024,59742463,Research,0.28,2739,274,0.9014598540145985,0.7333333333333333,0.001786863917044854,0.1138707103974771,True,80000.0
+66631,lmsys-chatbot-arena,LMSYS - Chatbot Arena Human Preference Predictions,2024,39244296,Research,0.55,1687,183,0.9781420765027322,0.6923076923076923,0.01081040556458837,0.48779691929062935,True,100000.0
+67356,leash-BELKA,NeurIPS 2024 - Predict New Medicines with BELKA,2024,57273273,Featured,0.35,1950,196,1.0,1.0,0.036167062874469046,0.09946609438226714,True,50000.0
+70089,um-game-playing-strength-of-mcts-variants,UM - Game-Playing Strength of MCTS Variants,2024,39243534,Research,0.35,1608,160,0.5125,0.0,0.0009357211461454836,2.310770454158044,False,50000.0
+70367,ariel-data-challenge-2024,NeurIPS - Ariel Data Challenge 2024,2024,62368338,Featured,0.35,1151,114,0.07017543859649122,0.0,0.004825141737998272,0.24723880953233296,True,50000.0
+70942,equity-post-HCT-survival-predictions,CIBMTR - Equity in post-HCT Survival Predictions,2025,70384193,Research,0.25,3325,330,0.2606060606060606,0.5625,0.0016318340732672082,0.5450312083197351,True,50000.0
+71485,learning-agency-lab-automated-essay-scoring-2,Learning Agency Lab - Automated Essay Scoring 2.0,2024,39243606,Featured,0.3,2706,269,0.9888475836431226,0.8,0.0019129554292091834,0.17239281625807204,True,50000.0
+71549,rsna-2024-lumbar-spine-degenerative-classification,RSNA 2024 Lumbar Spine Degenerative Classification,2024,57120817,Featured,0.38,1874,186,0.07526881720430108,0.0,0.010127275629207585,0.06465901475840459,True,50000.0
+71885,image-matching-challenge-2024,Image Matching Challenge 2024 - Hexathlon,2024,53070826,Research,0.32,929,101,0.7821782178217822,0.0,0.005223577504135305,0.7134323675360073,True,50000.0
+74608,neurips-open-polymer-prediction-2025,NeurIPS - Open Polymer Prediction 2025,2025,84603218,Featured,0.08,2240,223,0.8789237668161435,0.0,0.0018557773160367012,1.007151245876519,True,50000.0
+81933,child-mind-institute-problematic-internet-use,Child Mind Institute — Problematic Internet Use,2024,39243606,Featured,0.38,3559,354,0.9661016949152542,0.29411764705882354,0.013226847230025953,0.3253335154079078,True,60000.0
+82370,make-data-count-finding-data-references,Make Data Count - Finding Data References,2025,84751785,Research,0.3,1282,126,0.047619047619047616,0.0,0.03504705066723315,0.30940508927781485,True,100000.0
+82695,eedi-mining-misconceptions-in-mathematics,Eedi - Mining Misconceptions in Mathematics,2024,MAP@{K},Featured,0.28,1446,143,0.26573426573426573,0.0,0.017922996756040383,1.8976635545185256,True,55000.0
+83035,llms-you-cant-please-them-all,LLMs - You Can't Please Them All,2025,72209307,Featured,0.3,1692,169,0.28994082840236685,0.0,0.20816085206321472,0.0,True,50000.0
+84969,czii-cryo-et-object-identification,CZII - CryoET Object Identification,2025,69532748,Featured,0.26,931,99,0.12121212121212122,0.0,0.0024551582308574914,1.5427704028166789,True,75000.0
+87793,stanford-rna-3d-folding,Stanford RNA 3D Folding,2025,77405771,Featured,0.34,1410,150,0.9133333333333333,0.38461538461538464,0.022785590237195518,0.6833924352146347,True,75000.0
+89659,drawing-with-llms,Drawing with LLMs,2025,77383037,Featured,0.52,1309,130,0.46153846153846156,0.0,0.013595429746508979,0.9435221377479615,True,50000.0
+91496,arc-prize-2025,ARC Prize 2025,2025,58528658,Featured,0.5,1455,144,0.9791666666666666,0.75,1.3417529999999995,5.58970242660162,False,1000000.0
+91498,image-matching-challenge-2025,Image Matching Challenge 2025,2025,79323862,Research,0.5,943,97,0.5876288659793815,0.0,1.2507007856557761,3.157539440867972,False,50000.0
+91844,birdclef-2025,BirdCLEF+ 2025,2025,52665836,Research,0.34,2031,202,0.6732673267326733,0.0,0.00778269985067428,0.22256006076353252,True,50000.0
+94635,jigsaw-agile-community-rules,Jigsaw - Agile Community Rules Classification,2025,87546856,Featured,0.29,2445,248,0.04838709677419355,0.8461538461538461,0.000721612069919145,0.09450790395127752,True,100000.0
+97984,physionet-ecg-image-digitization,PhysioNet - Digitization of ECG Images,2026,92927228,Research,0.2,1424,141,0.0425531914893617,0.0,0.06217915129878963,0.8865060219395076,True,50000.0
+99552,rsna-intracranial-aneurysm-detection,RSNA Intracranial Aneurysm Detection,2025,86873747,Featured,0.32,1147,114,0.06140350877192982,0.0,0.012436773313957889,0.9486590910214034,True,50000.0
+101849,ariel-data-challenge-2025,NeurIPS - Ariel Data Challenge 2025,2025,62368338,Featured,0.33,860,100,0.31,0.0,0.006911196048297192,5.290440833318786,False,50000.0
+102335,cmi-detect-behavior-with-sensor-data,CMI - Detect Behavior with Sensor Data,2025,83896558,Featured,0.42,2657,264,0.571969696969697,0.0,0.007430526667301073,0.9896601155475964,True,50000.0
+104383,map-charting-student-math-misunderstandings,MAP - Charting Student Math Misunderstandings,2025,MAP@{K},Featured,0.5,1857,182,0.7912087912087912,0.0,0.0006897223454463805,0.42947871343472965,True,55000.0
+112509,csiro-biomass,CSIRO - Image2Biomass Prediction,2026,39243596,Research,0.53,3805,382,0.581151832460733,0.11764705882352941,0.017320168369356764,0.19707697413306927,True,75000.0
+117682,vesuvius-challenge-surface-detection,Vesuvius Challenge - Surface Detection,2026,96973679,Research,0.2,1391,134,0.34328358208955223,0.25,0.004629066907557014,0.9768854281649273,True,200000.0
+118765,stanford-rna-3d-folding-2,Stanford RNA 3D Folding Part 2,2026,106017268,Featured,0.48,1876,183,0.3879781420765027,1.0,0.02438661474982816,0.1877333883832326,True,75000.0
+121150,deep-past-initiative-machine-translation,Deep Past Challenge - Translate Akkadian to English,2026,104289443,Featured,0.34,2674,266,0.5939849624060151,0.0,0.3689619841759314,2.614255866685774,False,50000.0
+129329,birdclef-2026,BirdCLEF+ 2026,2026,52665836,Research,0.34,4094,410,0.03902439024390244,0.0,0.003026050789316435,1.8550988455657786,True,50000.0
+129716,nvidia-nemotron-model-reasoning-challenge,NVIDIA Nemotron Model Reasoning Challenge,2026,109982711,Featured,0.5,4185,410,0.9634146341463414,0.16666666666666666,0.005930400000000005,2.023472278429786,False,106388.0
+132265,rogii-wellbore-geology-prediction,ROGII - Wellbore Geology Prediction,2026,39243534,Featured,0.26,6125,607,0.3245469522240527,0.9523809523809523,0.336754854122494,0.48591869971741725,True,50000.0
+133468,arc-prize-2026-arc-agi-3,ARC Prize 2026 - ARC-AGI-3,2026,104668730,Featured,0.5,4923,490,0.9387755102040817,0.0,4.913721250419962,0.284935298668188,True,850000.0
+133469,arc-prize-2026-arc-agi-2,ARC Prize 2026 - ARC-AGI-2,2026,58528658,Featured,0.5,3543,350,0.6057142857142858,0.0,3.7064999999999997,0.3372453797382976,True,700000.0
+134815,ai-agent-security-multi-step-tool-attacks,AI Agent Security - Multi-Step Tool Attacks,2026,122642336,Featured,0.5,4186,413,0.007263922518159807,0.0,0.10007549999999851,34.32408531558726,False,50000.0
+136605,biohub-cell-tracking-during-development,Biohub - Cell Tracking During Development,2026,124523554,Research,0.29,3947,387,0.165374677002584,0.5294117647058824,0.007534770399799417,0.9526650060429858,True,60000.0
+147734,kaggriculture,Kaggriculture,2026,kaggriculture,Featured,0.3,10148,1002,0.0029940119760479044,0.10344827586206896,23.69822573613933,2.8238829495991435,False,50000.0
+149921,gemma-4-developer-agent,Google - The Gemma 4 Developer Agent Competition,2026,134593259,Featured,0.5,7142,700,0.9985714285714286,0.9583333333333334,0.02556206896551725,4.721435316336166,False,75000.0
+154281,rsna-knee-abnormality-detection,RSNA Knee Abnormality Detection,2026,39244492,Research,0.3,6299,625,0.0864,0.0,0.001425567360987492,0.5336288326168027,True,77000.0

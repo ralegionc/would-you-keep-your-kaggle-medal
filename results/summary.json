@@ -1,0 +1,36 @@
+{
+ "n_medal_comps": 461,
+ "n_excluded_time": 18,
+ "n_excluded_p": 59,
+ "n_analysed": 386,
+ "excluded_share": 0.163,
+ "K3_restricted": false,
+ "K2_median_ratio": 1.037,
+ "K2_fired": false,
+ "H1_median_luck_share": 0.768,
+ "H1_pass": true,
+ "pooled_tied": 45157,
+ "pooled_medals": 63577,
+ "H2": {
+  "n_threshold": 60,
+  "n_continuous": 143,
+  "median_threshold": 0.34,
+  "median_continuous": 0.9,
+  "p": 0.9997341626430569,
+  "pass_": false
+ },
+ "H3": {
+  "rho": 0.067,
+  "p": 0.18758037527756916,
+  "pass_": false
+ },
+ "H4": {
+  "rho": 0.144,
+  "p": 0.004458973512306536,
+  "pass_": true
+ },
+ "robust_z164_median": 0.691,
+ "robust_featured_median": 0.797,
+ "share_comps_with_any_tied": 0.909,
+ "share_comps_gold_tied_with_cut": null
+}

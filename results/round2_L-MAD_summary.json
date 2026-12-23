@@ -1,0 +1,14 @@
+{
+ "estimator": "L-MAD",
+ "n": 359,
+ "n_unmeasurable": 27,
+ "median_share": 0.388,
+ "mean_share": 0.458,
+ "median_gold_share": 0.0,
+ "share_comps_half_or_more": 0.451,
+ "winner_tied_share": 0.733,
+ "n_winner_tied": 263,
+ "usd_total": 19358135,
+ "usd_in_winner_tied": 15494135,
+ "featured_median": 0.445
+}

@@ -73,3 +73,23 @@ Any change to this plan after results are seen is logged here with a date and re
 - Simulation K1b: the K1 grid plus junk early submissions (variant 0 is near-chance with probability 0.5) and K in {2, 5, 20}.
 - Selection rule: the candidate whose worst cell is closest to 1 (smallest max |log ratio|) is chosen; it counts as validated only if every cell lies in 0.8 to 1.2. If none passes, the README keeps the range and says so.
 - Exploratory additions, not hypothesis tests: share of competitions whose winner is inside the disagreement with second place, and prize money (USD) in those competitions.
+
+## Round 3 plan (2026-12-23, committed before any Round 3 number was computed)
+
+**Already seen:** Rounds 1 and 2, including how often the top two swap between boards. **Not seen:** how many medal-zone teams change between boards.
+
+**Question.** If the private board were scored again on a fresh sample of the same size, what share of the medal zone would change hands?
+
+**Medal zone.** The top M teams by private score, where M is the number of medals awarded. Turnover is the share of those M teams that are not in the top M on another scoring.
+
+**Model.** For each competition and noise estimate: private noise = spread(d) x sqrt(p), public noise = spread(d) x sqrt(1 - p). True team quality is estimated from private scores by nonparametric maximum likelihood, so that lucky scores are pulled back. New scores are drawn as quality plus noise and the zone is recounted.
+
+**Test against reality.** The same model predicts turnover on the *public* board, which is observed. Competitions with an even Id choose among L, L-MAD, E and E-MAD (smallest mean absolute error). F and F-MAD are shown but cannot be chosen, because they measure noise on the same scores being predicted. Competitions with an odd Id are the held-out test.
+
+**R1, passes only if both hold on held-out competitions:** mean predicted minus mean observed turnover is within 0.05, and the slope of observed on predicted is between 0.8 and 1.2.
+
+**K4, known answer:** on synthetic competitions the predicted fresh turnover must be within 0.03 of the truth on average. If K4 fails, no Round 3 estimate is reported.
+
+**If R1 fails,** the observed public-board turnover is reported as a plain fact, and the fresh-sample figure is labelled unvalidated.
+
+**Known limits.** Final submissions were partly chosen by public score, and the public part is usually smaller than the private part. Split shift counts as noise here.

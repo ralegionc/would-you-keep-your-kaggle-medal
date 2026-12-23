@@ -53,3 +53,13 @@ Only 7 clean competitions state a test-set size (regex hits read by hand; inform
 - Formula check miscounted: the final-submission SE exceeds the assumed formula ceiling in 5 of 7 (socialNetwork was missed), and so does the earliest-submission SE. The AUC ceiling assumes balanced classes and a correlation of 0.5 between models, so it is not a strict maximum.
 - "Median team makes about 16 submissions" was the median over competitions of the average per team. The median medal team made 28 scored submissions; 18% made fewer than 5.
 - sim_k1.py --original restores the estimator that failed K1; the first three cells reproduce exactly.
+
+## 2026-12-23: Round 3, predicted medal turnover, R1 PASS
+
+- Plan committed first (4c7f183). The first run timed out after K4 and before any real result; the sampling was then vectorised and parallelised with the model unchanged.
+- K4 known answer: bias -0.009, mean absolute error 0.029. PASS.
+- Chosen on even Ids: L-MAD (MAE 0.076). Held-out odd Ids, n 175: predicted 0.267, observed 0.252, slope 0.923, correlation 0.855, MAE 0.085. R1 PASS.
+- All 355: fresh-sample turnover mean 0.235 (0.210 to 0.263), median 0.122; observed public turnover 0.236. By estimator: F-MAD 0.17, L-MAD 0.24, F 0.26, E-MAD 0.28, L 0.41, E 0.44.
+- Winner stays first: model 0.38, but 0.48 of private winners were first on the public board. The model looks too pessimistic about winners and K4 did not test this, so it is not reported as a finding.
+- Largest miss: ai-agent-security-multi-step-tool-attacks, predicted 0.01, observed 0.99. Kept in.
+- The title "Half the Medals Could Flip" is not supported (average is about a quarter), so the README and page are retitled "Would You Keep Your Kaggle Medal?". The Wall of Medals now shows predicted turnover instead of the "inside the disagreement" share.

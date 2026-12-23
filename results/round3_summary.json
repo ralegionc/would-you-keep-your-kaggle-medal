@@ -1,0 +1,147 @@
+{
+ "K4_bias": -0.0092,
+ "chosen": "L-MAD",
+ "R1_pass": true,
+ "held_out": {
+  "n": 175,
+  "observed": 0.252,
+  "predicted": 0.267,
+  "mae": 0.085,
+  "slope": 0.923,
+  "corr": 0.855
+ },
+ "choose": {
+  "E": {
+   "n": 180,
+   "observed": 0.221,
+   "predicted": 0.458,
+   "mae": 0.255,
+   "slope": 0.476,
+   "corr": 0.605
+  },
+  "E-MAD": {
+   "n": 179,
+   "observed": 0.223,
+   "predicted": 0.305,
+   "mae": 0.129,
+   "slope": 0.699,
+   "corr": 0.792
+  },
+  "F": {
+   "n": 180,
+   "observed": 0.221,
+   "predicted": 0.284,
+   "mae": 0.1,
+   "slope": 0.804,
+   "corr": 0.816
+  },
+  "F-MAD": {
+   "n": 180,
+   "observed": 0.221,
+   "predicted": 0.201,
+   "mae": 0.079,
+   "slope": 0.959,
+   "corr": 0.853
+  },
+  "L": {
+   "n": 179,
+   "observed": 0.218,
+   "predicted": 0.417,
+   "mae": 0.215,
+   "slope": 0.555,
+   "corr": 0.691
+  },
+  "L-MAD": {
+   "n": 180,
+   "observed": 0.221,
+   "predicted": 0.265,
+   "mae": 0.076,
+   "slope": 0.879,
+   "corr": 0.911
+  }
+ },
+ "test": {
+  "E": {
+   "n": 176,
+   "observed": 0.251,
+   "predicted": 0.469,
+   "mae": 0.241,
+   "slope": 0.539,
+   "corr": 0.643
+  },
+  "E-MAD": {
+   "n": 174,
+   "observed": 0.251,
+   "predicted": 0.313,
+   "mae": 0.133,
+   "slope": 0.738,
+   "corr": 0.764
+  },
+  "F": {
+   "n": 175,
+   "observed": 0.252,
+   "predicted": 0.296,
+   "mae": 0.096,
+   "slope": 0.914,
+   "corr": 0.85
+  },
+  "F-MAD": {
+   "n": 164,
+   "observed": 0.248,
+   "predicted": 0.187,
+   "mae": 0.089,
+   "slope": 1.123,
+   "corr": 0.835
+  },
+  "L": {
+   "n": 176,
+   "observed": 0.251,
+   "predicted": 0.446,
+   "mae": 0.216,
+   "slope": 0.564,
+   "corr": 0.679
+  },
+  "L-MAD": {
+   "n": 175,
+   "observed": 0.252,
+   "predicted": 0.267,
+   "mae": 0.085,
+   "slope": 0.923,
+   "corr": 0.855
+  }
+ },
+ "n": 355,
+ "observed_public_turnover": [
+  0.236,
+  0.209,
+  0.265
+ ],
+ "private_winner_first_on_public": 0.479,
+ "fresh_turnover": [
+  0.235,
+  0.21,
+  0.263
+ ],
+ "fresh_median": 0.122,
+ "winner_stays": [
+  0.383,
+  0.348,
+  0.416
+ ],
+ "fresh_by_estimator": {
+  "E": 0.437,
+  "E-MAD": 0.278,
+  "F": 0.258,
+  "F-MAD": 0.166,
+  "L": 0.405,
+  "L-MAD": 0.235
+ },
+ "winner_by_estimator": {
+  "E": 0.25,
+  "E-MAD": 0.358,
+  "F": 0.358,
+  "F-MAD": 0.41,
+  "L": 0.274,
+  "L-MAD": 0.383
+ }
+}

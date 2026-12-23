@@ -1,5 +1,4 @@
-"""Figures for Round 2: Wall of Medals (range over six estimators, L-MAD dot) and the
-real-data flip validation. Writes figures/*.png and docs/data.json for the interactive page."""
+"""Figures: Wall of Medals and held-out test (Round 3), top-two flip check (Round 2). Writes figures/*.png and docs/data.json for the interactive page."""
 from pathlib import Path
 import json
 import numpy as np, pandas as pd
@@ -8,7 +7,6 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "results"
-EST = ["F", "F-MAD", "L", "L-MAD", "E", "E-MAD"]
 BG, INK, MUTE, HUE, GRID = "#0f1115", "#e8e6e1", "#8a8f98", "#f2b544", "#262a33"
 
 
@@ -20,27 +18,43 @@ def style(ax):
 
 
 def wall(df):
+    df = df.sort_values("fresh", ascending=False).reset_index(drop=True)
     fig, ax = plt.subplots(figsize=(16, 6.5), facecolor=BG); style(ax)
     x = np.arange(len(df))
-    ax.vlines(x, df.lo * 100, df.hi * 100, color=HUE, alpha=0.45, lw=2)
-    ax.scatter(x, df["L-MAD"] * 100, s=10, color=HUE, zorder=3)
-    m = df["L-MAD"].median() * 100
-    ax.hlines(m, -3, len(df), color=MUTE, lw=1, ls=(0, (4, 4)))
-    ax.text(len(df) + 2, m, f"median {m:.0f}%", color=INK, va="center", fontsize=10)
-    yrs = df.year
-    ticks = [yrs[yrs == y].index[0] for y in sorted(yrs.unique()) if y % 2 == 0]
-    ax.set_xticks(ticks, [str(yrs[i]) for i in ticks])
+    ax.bar(x, df.fresh * 100, width=0.72, color=HUE, alpha=0.75)
+    ax.scatter(x, df.observed * 100, s=12, color=INK, zorder=3, linewidths=0)
+    mean = df.fresh.mean() * 100
+    ax.axhline(mean, color=MUTE, lw=1, ls=(0, (4, 4)))
+    ax.text(len(df) - 1, mean + 1.5, f"average {mean:.0f}%", color=INK, ha="right", fontsize=11)
+    ax.set_xticks([]); ax.set_xlim(-2, len(df) + 1); ax.set_ylim(0, 102)
     ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
-    ax.set_ylim(-2, 102); ax.set_xlim(-3, len(df) + 45)
-    fig.text(0.04, 0.95, "The Wall of Medals", color=INK, fontsize=20, weight="bold")
-    fig.text(0.04, 0.905, f"{len(df)} Kaggle competitions. Share of medal places whose lead over the first "
-             "non-medal team sits inside public-to-private disagreement.", color=MUTE, fontsize=11)
-    fig.text(0.04, 0.875, "Dot: chosen estimator (latest unselected submission, robust spread). "
-             "Line: range over six estimators.", color=MUTE, fontsize=11)
-    fig.text(0.04, 0.02, "Data: Meta Kaggle. Disagreement includes sampling noise, grouped rows and split shift.",
-             color=MUTE, fontsize=9)
-    plt.subplots_adjust(left=0.04, right=0.99, top=0.84, bottom=0.08)
+    fig.text(0.04, 0.94, "The Wall of Medals", color=INK, fontsize=20, weight="bold")
+    fig.text(0.04, 0.895, f"{len(df)} Kaggle competitions, most fragile first. Gold bar: share of medal places predicted to change "
+             "hands if the private board were scored on fresh data.", color=MUTE, fontsize=11)
+    fig.text(0.04, 0.862, "White dot: share that really was different on the public board.", color=MUTE, fontsize=11)
+    fig.text(0.04, 0.02, "Data: Meta Kaggle. Changes include sampling noise, grouped rows and split shift.", color=MUTE, fontsize=9)
+    plt.subplots_adjust(left=0.04, right=0.99, top=0.83, bottom=0.07)
     fig.savefig(ROOT / "figures" / "wall_of_medals.png", dpi=160, facecolor=BG); plt.close(fig)
+
+
+def heldout(d, summ):
+    d = d[(d.est == summ["chosen"]) & (d.Id % 2 == 1)]
+    h = summ["held_out"]
+    fig, ax = plt.subplots(figsize=(7.5, 7.5), facecolor=BG); style(ax)
+    ax.grid(axis="x", color=GRID, lw=0.8)
+    ax.plot([0, 100], [0, 100], color=MUTE, lw=1, ls=(0, (4, 4)))
+    ax.scatter(d.pred_public * 100, d.observed * 100, s=34, color=HUE, alpha=0.7, edgecolors=BG, linewidths=0.8)
+    ax.text(99, 88, "perfect\nprediction", color=MUTE, ha="right", va="top", fontsize=9)
+    t = [0, 25, 50, 75, 100]
+    ax.set_xticks(t, [f"{v}%" for v in t]); ax.set_yticks(t, [f"{v}%" for v in t])
+    ax.set_xlim(-2, 102); ax.set_ylim(-2, 102)
+    ax.set_xlabel("Predicted share of medal places that change", color=MUTE)
+    ax.set_ylabel("Observed on the public board", color=MUTE)
+    fig.text(0.11, 0.945, "The prediction holds on unseen competitions", color=INK, fontsize=15, weight="bold")
+    fig.text(0.11, 0.91, f"{h['n']} held-out competitions. Average predicted {h['predicted']:.0%}, observed {h['observed']:.0%}.",
+             color=MUTE, fontsize=10)
+    plt.subplots_adjust(left=0.11, right=0.97, top=0.88, bottom=0.09)
+    fig.savefig(ROOT / "figures" / "heldout_turnover.png", dpi=160, facecolor=BG); plt.close(fig)
 
 
 def flips():
@@ -66,23 +80,23 @@ def flips():
 
 def main():
     (ROOT / "figures").mkdir(exist_ok=True); (ROOT / "docs").mkdir(exist_ok=True)
-    base = pd.read_csv(R / "round2_L-MAD.csv")
-    for e in EST:
-        base = base.merge(pd.read_csv(R / f"round2_{e}.csv")[["Id", "share"]].rename(columns={"share": e}), on="Id", how="left")
-    base["lo"], base["hi"] = base[EST].min(axis=1), base[EST].max(axis=1)
+    summ = json.load(open(R / "round3_summary.json"))
+    d = pd.read_csv(R / "round3.csv")
+    base = pd.read_csv(R / "round2_L-MAD.csv").merge(
+        d.loc[d.est == summ["chosen"], ["Id", "observed", "fresh"]], on="Id")
     dl = pd.read_parquet(ROOT / "data" / "competitions.parquet").set_index("Id").DeadlineDate
     base["deadline"] = pd.to_datetime(base.Id.map(dl))
     base = base.sort_values("deadline").reset_index(drop=True)
-    wall(base); flips()
+    wall(base); heldout(d, summ); flips()
     rec = base[["slug", "title", "year", "metric", "segment", "n_medals", "usd", "winner_tied",
-                "winner_gap_over_se", "L-MAD", "lo", "hi"]].rename(columns={"L-MAD": "share"})
-    rec = rec.replace({np.nan: None}).round(3)
+                "winner_gap_over_se", "fresh", "observed"]].round(3)
+    rec = rec.astype(object).where(rec.notna(), None)
     json.dump(rec.to_dict("records"), open(ROOT / "docs" / "data.json", "w"))
-    print(len(rec), "competitions written")
+    print(len(rec), "competitions; tied", round(base.winner_tied.mean(), 3))
 
 
 def page():
-    data = open(ROOT / "docs" / "data.json").read()
+    data = open(ROOT / "docs" / "data.json").read().replace("</", "<\\/")
     html = open(ROOT / "src" / "page_template.html", encoding="utf-8").read().replace("__DATA__", data)
     open(ROOT / "docs" / "index.html", "w", encoding="utf-8").write(html)
 

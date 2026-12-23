@@ -1,40 +1,42 @@
-# Half the Medals Could Flip
+# Would You Keep Your Kaggle Medal?
 
-Kaggle scores every final submission twice, on two separate parts of the test set: a public part shown during the competition and a private part that decides the medals. This project asks how much of the medal table sits inside the disagreement between those two parts.
+Kaggle scores every final submission twice, on two separate parts of the test set: a public part shown during the competition and a private part that decides the medals. If the private part were scored again on fresh data, how many medal places would change hands?
+
+**About a quarter, on average. But it is very uneven: in 45% of competitions fewer than one in ten would change, and in 19% at least half would.**
 
 ![The Wall of Medals](figures/wall_of_medals.png)
 
+Explore every competition: [interactive page](https://ralegionc.github.io/half-the-medals-could-flip/).
+
 ## Findings
 
-Across 359 medal competitions from 2010 to 2026 where the noise could be measured:
+355 medal competitions, 2010 to 2026:
 
-- **In 73% of competitions, the winner's lead over second place is inside the public-to-private disagreement.** Across all six estimators the figure is 69% to 85%. Those competitions carried $15.5M of the $19.4M in prize money.
-- **The median competition has 39% of its medal places inside the disagreement.** This number depends heavily on the estimator, which gives anything from 27% to 85%, so treat it as rough. The project title is a headline for that range, not a measured 50%.
-- **The "tied" calls match what the two leaderboards did.** When the winner's lead is under half a noise unit, first and second were in the other order on the public board 50% of the time, which is a coin toss. Above 2 noise units this drops to 2% to 6%.
+- **24% of medal places are predicted to change hands on fresh data** (95% interval 21% to 26%). The median competition is lower, at 12%, because a minority of very fragile competitions pull the average up.
+- **The prediction was tested on competitions it had not seen.** On 175 held-out competitions it predicted that 26.7% of places would differ on the public board. The real figure was 25.2%.
+- **Winners are fragile too.** In 73% of 359 competitions, the winner's lead over second place is within the noise. Only 48% of private winners were also first on the public board.
 
-![Flip validation](figures/flip_validation.png)
+![Held-out test](figures/heldout_turnover.png)
 
-"Disagreement" is not the same as pure luck. It mixes three things: random sampling of test rows, grouped rows (many rows from one subject or device), and real differences between the two parts when the split is not random. A formula check on the 7 competitions whose descriptions give a test-set size found that the final-submission noise estimate was above the assumed row-sampling ceiling in 5 of 7.
-
-Interactive version: [ralegionc.github.io/half-the-medals-could-flip](https://ralegionc.github.io/half-the-medals-could-flip/). You can hover any competition, filter by type, and sort by share.
+This is not the same as saying a quarter of medals are pure luck. Changes come from random sampling of test rows, from grouped rows (many rows from one subject or device), and from real differences between the two parts when the split is not random.
 
 ## Method
 
-For two teams, the public gap minus the private gap carries no signal, only disagreement between the two parts. The spread of that quantity across pairs of teams near the medal zone, multiplied by sqrt(p) (p is the public share), gives the noise on a private gap. The test-set size is not needed. A medal team counts as inside the disagreement when its private lead over the first non-medal team is less than 1.96 times that noise.
+1. **Measure the noise.** For two teams, the public gap minus the private gap carries no signal, only disagreement between the two parts. Its spread across teams near the medal zone gives the noise on a score, without knowing the test-set size. The spread is measured on each team's latest submission that it did not select, because selected ones were picked for a lucky public score, and with a robust measure that ignores junk submissions.
+2. **Estimate true quality.** The top scores are partly lucky, so each team's score is pulled back using the distribution of all teams (nonparametric maximum likelihood).
+3. **Score again.** Draw new scores as quality plus noise, recount the medal zone, repeat.
 
-The hard part is choosing which submission to measure the disagreement on:
+The medal zone is the top M teams by private score, where M is the number of medals awarded.
 
-| Estimator | Submission used | Problem |
-|---|---|---|
-| F | Final | Chosen by public score, which shrinks the spread; understates by up to 45% (K1) |
-| E | Earliest | Early submissions are often junk, which inflates the spread about 2x |
-| **L-MAD** (chosen) | Latest submission the team did not select, robust spread | Accurate within 0.89 to 1.05 when teams make 5 or more submissions; overstates up to 1.6x with only 2 |
+**How the noise measure was chosen.** Four candidates were compared on competitions with an even Id, and the winner was judged once on those with an odd Id. The pass mark was fixed and committed beforehand: average error within 5 points and slope between 0.8 and 1.2. It passed with 1.5 points and 0.92. The rejected candidates gave 28% to 44% instead of 24%, so the choice matters.
 
-The median medal-winning team made 28 scored submissions, where L-MAD performs well in simulation. About 18% made fewer than 5, where it may overstate the noise.
+**A second check, on winners.** When the winner's lead is under half a noise unit, first and second were in the other order on the public board 50% of the time, a coin toss. Above 2 noise units this is 2% to 6%.
+
+![Flip validation](figures/flip_validation.png)
 
 ## Pre-registration record
 
-[PREREG.md](PREREG.md) was written before any results and amended only through dated deviations. The repository was first committed after the work was done, so the git history does not independently prove that order. [LOG.md](LOG.md) has the full history.
+[PREREG.md](PREREG.md) was written before any results and amended only through dated deviations. Rounds 1 and 2 were first committed after they were finished, so git does not prove their order. The Round 3 plan has its own commit, made before Round 3 was run. [LOG.md](LOG.md) has the full history.
 
 | Step | Outcome |
 |---|---|
@@ -48,6 +50,8 @@ The median medal-winning team made 28 scored submissions, where L-MAD performs w
 | Deviation 2: reframed from "luck" to "disagreement" | All later work is exploratory |
 | Round 2: K1b with junk submissions, rule set in advance | Chose L-MAD; **not fully validated** (fails at 2 submissions per team) |
 | Real-data flip check | Tied calls flip 40%, separated calls 4% |
+| Round 3, K4: known-answer test of the re-scoring model | Passed (bias -0.9 points) |
+| Round 3, R1: held-out turnover | **Passed**: predicted 26.7%, observed 25.2%, slope 0.92 |
 
 ## Reproduce
 
@@ -66,6 +70,7 @@ python src/sim_k1b.py 40
 python src/analyze.py
 python src/analytic_check.py
 python src/round2.py
+python src/rescore.py                # Round 3, about 4 minutes on 5 cores
 python src/validate_flips.py
 python src/figures.py
 python -m pytest tests
@@ -73,8 +78,11 @@ python -m pytest tests
 
 ## Limits
 
+- The prediction is for averages. For a single competition it is typically off by about 9 points, and sometimes far more. The worst held-out miss was a 2026 competition predicted at 1% where 99% of places differed.
+- Fresh private data cannot be observed. The held-out test is on the public board, which is the closest real substitute, and final submissions were partly chosen by public score.
+- The model also estimates how often winners would stay first (38%), but that disagrees with the 48% seen on the public board, so it is not used as a finding.
 - Meta Kaggle does not record test-set sizes, so the formula check covers only 7 competitions.
 - Time-based splits are found by a keyword search of competition descriptions, which can miss some.
 - The flip check compares final submissions, which teams chose partly by public score. It shows that the noise scale is informative, not that any one medal was decided by chance.
-- In 27 of 386 competitions the chosen estimator measures zero noise. They are left out of the findings above.
+- In 27 of 386 competitions the chosen measure finds zero noise, and 4 more have too few teams to re-score. They are left out.
 - Ties are counted against the first non-medal team, and for the winner against second place, not between every pair.

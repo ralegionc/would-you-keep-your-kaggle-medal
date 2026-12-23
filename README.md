@@ -6,7 +6,7 @@ Kaggle scores every final submission twice, on two separate parts of the test se
 
 ![The Wall of Medals](figures/wall_of_medals.png)
 
-Explore every competition: [interactive page](https://ralegionc.github.io/half-the-medals-could-flip/).
+Explore every competition: [interactive page](https://ralegionc.github.io/would-you-keep-your-kaggle-medal/).
 
 ## Findings
 
